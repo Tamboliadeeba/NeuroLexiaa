@@ -267,8 +267,9 @@ export interface LaunchAudio {
  * Returns null if audio is muted, unavailable, or prefers-reduced-motion is set.
  */
 export function buildLaunchAudio(): LaunchAudio | null {
-  const ac = getAC();
-  if (!ac) return null;
+  const context = getAC();
+  if (!context) return null;
+  const ac: AudioContext = context;
 
   // Resume on first call (browsers may start suspended)
   void ac.resume().catch(() => {});

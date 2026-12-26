@@ -105,8 +105,25 @@ export function spawnPositions(
   minGap = 24,
 ): { x: number; y: number }[] {
   const minDist = radius * 2 + minGap;
-  const placed: { x: number; y: number }[] = [];
+  let placed: { x: number; y: number }[] = [];
   const MAX_ATTEMPTS = 800;
+  const MAX_LAYOUTS = 50;
+
+  // On small screens the first few bubbles can leave no room for the rest,
+  // so start the whole layout again when one does not fit.
+  for (let layout = 1; layout < MAX_LAYOUTS && placed.length < count; layout++) {
+    placed = [];
+    for (let i = 0; i < count; i++) {
+      for (let attempts = 0; attempts < MAX_ATTEMPTS && placed.length === i; attempts++) {
+        const x = radius + Math.random() * (w - radius * 2);
+        const y = radius + Math.random() * (h - radius * 2);
+        if (placed.every((p) => Math.hypot(x - p.x, y - p.y) >= minDist)) placed.push({ x, y });
+      }
+      if (placed.length === i) break;
+    }
+  }
+  if (placed.length === count) return placed;
+  placed = [];
 
   for (let i = 0; i < count; i++) {
     let attempts = 0;

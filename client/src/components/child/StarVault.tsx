@@ -13,6 +13,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
+import type { MotionStyle } from 'framer-motion';
 import { useChildStore } from '../../store/childStore';
 
 interface StarVaultProps {
@@ -69,7 +70,7 @@ export default function StarVault({ totalStars: propStars, style }: StarVaultPro
         fontSize: 'clamp(0.85rem, 1.8vw, 1rem)',
         letterSpacing: '0.04em',
         ...(style ?? {}),
-      }}
+      } as MotionStyle}
     >
       <VaultJarIcon />
       <motion.span

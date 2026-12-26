@@ -536,6 +536,20 @@ function UnlockPill({ unlock, active }: { unlock: UnlockItem; active?: boolean }
 
 // ── Main component ────────────────────────────────────────────────────────────
 
+/** Refresh the names of children already set up for biometric login on this device. */
+function _persistChildrenToStorage(list: { id: string; name: string }[]): void {
+  try {
+    const stored: { childId: string; name: string }[] = JSON.parse(
+      localStorage.getItem('registered_children') ?? '[]',
+    );
+    const updated = stored.map((entry) => ({
+      ...entry,
+      name: list.find((c) => c.id === entry.childId)?.name ?? entry.name,
+    }));
+    localStorage.setItem('registered_children', JSON.stringify(updated));
+  } catch { /* storage unavailable or corrupt: the dashboard must still load */ }
+}
+
 export default function ParentDashboard() {
   const { t, i18n } = useTranslation('parent');
   const navigate = useNavigate();
@@ -579,7 +593,7 @@ export default function ParentDashboard() {
       const res = await api.get('/api/children');
       const list = res.data as Child[];
       setChildren(list);
-      // Also write to localStorage so ChildLogin can use this list
+      // Keep the names on the login screen's saved tiles up to date
       _persistChildrenToStorage(list);
       // Auto-select first child if none selected and no target from navigation state
       if (!selectedChildId && list.length > 0) {

@@ -222,7 +222,7 @@ export default function ChildLogin() {
       const optRes = await api.get(`/api/auth/webauthn/authenticate/options?childId=${childId}`);
 
       // 2. Start browser WebAuthn ceremony (shows biometric prompt)
-      const authResponse = await startAuthentication(optRes.data);
+      const authResponse = await startAuthentication({ optionsJSON: optRes.data });
 
       onStatusChange('verifying');
 
@@ -579,6 +579,7 @@ function RegisteredTile({
       : 'rgba(123,97,255,0.4)';
 
   return (
+    <div style={{ position: 'relative' }}>
     <button
       type="button"
       onClick={() => { if (!busy) onLogin(setStatus); }}
@@ -634,8 +635,9 @@ function RegisteredTile({
         {!busy && <FingerprintSvg />}
         {statusLabel()}
       </span>
+    </button>
 
-      {/* Remove button — SVG cross, 48px touch area */}
+      {/* Remove button — sits beside the tile: a button cannot contain a button */}
       <button
         type="button"
         onClick={(e) => { e.stopPropagation(); onRemove(); }}
@@ -653,7 +655,7 @@ function RegisteredTile({
       >
         <XSvg />
       </button>
-    </button>
+    </div>
   );
 }
 

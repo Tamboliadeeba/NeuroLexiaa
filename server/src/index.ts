@@ -1,5 +1,6 @@
 import 'dotenv/config';
 import express from 'express';
+import 'express-async-errors';
 import cors from 'cors';
 
 import prisma          from './lib/prisma';
@@ -63,6 +64,14 @@ app.use('/api/reports',    reportsRouter);
 // ─── 404 catch-all ────────────────────────────────────────────────────────────
 app.use((_req, res) => {
   res.status(404).json({ error: 'Not found' });
+});
+
+// ─── Error handler — a failed request must not crash the server ──────────────
+app.use((err: unknown, _req: express.Request, res: express.Response, next: express.NextFunction) => {
+  console.error('[server] Request failed:', err);
+  if (res.headersSent) return next(err);
+  const status = (err as { status?: number }).status ?? 500;
+  res.status(status).json({ error: { code: 'INTERNAL', message: status < 500 ? 'Invalid request' : 'Internal server error' } });
 });
 
 // ─── Start — verify DB then bind ─────────────────────────────────────────────

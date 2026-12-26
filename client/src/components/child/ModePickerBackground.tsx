@@ -169,8 +169,6 @@ function NumbersBackground() {
             opacity: it.op,
             userSelect: 'none',
             lineHeight: 1,
-            // desktop-only items fade out on narrow screens
-            ...(i >= 8 ? { '@media(max-width:560px)': { display: 'none' } as unknown } : {}),
             animation: `nl-mpbg-float ${it.dur}s ease-in-out ${it.del}s infinite`,
             '--rot': `${it.rot}deg`,
             '--dx':  `${it.dx}px`,
@@ -219,7 +217,7 @@ function NumbersBackground() {
       </div>
       {/* Planet 2 — bottom-right small */}
       <div style={{ position: 'absolute', bottom: '12%', right: '4%', opacity: 0.45 }}>
-        <circle style={{ display:'block', width:52, height:52, borderRadius:'50%',
+        <div style={{ display:'block', width:52, height:52, borderRadius:'50%',
           background:'radial-gradient(circle at 35% 35%, var(--theme-accent,#7b61ff), var(--color-bg,#05071a))'}} />
       </div>
 

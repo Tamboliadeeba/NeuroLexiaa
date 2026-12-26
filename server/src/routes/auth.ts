@@ -11,7 +11,8 @@ import {
 import type {
   RegistrationResponseJSON,
   AuthenticationResponseJSON,
-} from '@simplewebauthn/types';
+  AuthenticatorTransportFuture,
+} from '@simplewebauthn/server';
 import prisma from '../lib/prisma';
 import { authLimiter, webauthnLimiter } from '../middleware/rateLimiter';
 import { requireParent, requirePendingChild, requireChild } from '../middleware/authMiddleware';
@@ -159,7 +160,7 @@ router.post('/login', authLimiter, async (req, res): Promise<void> => {
 
 // ── POST /api/auth/child/password ─────────────────────────────────────────────
 
-router.post('/child/password', async (req, res): Promise<void> => {
+router.post('/child/password', authLimiter, async (req, res): Promise<void> => {
   const parse = ChildPasswordSchema.safeParse(req.body);
   if (!parse.success) {
     res.status(422).json({ error: parse.error.errors[0]?.message ?? 'Validation error' });
@@ -313,8 +314,8 @@ router.get('/webauthn/register/options', requireParent, webauthnLimiter, async (
       residentKey: 'preferred',
     },
     excludeCredentials: child.credentials.map((c) => ({
-      id: c.credential_id,
-      transports: (c.transports ?? []) as AuthenticatorTransport[],
+      id: Buffer.from(c.credential_id).toString('base64url'),
+      transports: (c.transports ?? []) as AuthenticatorTransportFuture[],
     })),
   });
 
@@ -344,7 +345,7 @@ router.post('/webauthn/register/verify', requireParent, webauthnLimiter, async (
   let verification;
   try {
     verification = await verifyRegistrationResponse({
-      response: response as RegistrationResponseJSON,
+      response: response as unknown as RegistrationResponseJSON,
       expectedChallenge: challenge,
       expectedOrigin: expectedOrigin(),
       expectedRPID: rpId(),
@@ -366,12 +367,15 @@ router.post('/webauthn/register/verify', requireParent, webauthnLimiter, async (
 
   const { credential } = verification.registrationInfo;
 
+  // The library returns the credential ID as a base64url string
+  const credentialId = Buffer.from(credential.id, 'base64url');
+
   // Upsert credential (handles re-registration of the same authenticator)
   await prisma.childCredential.upsert({
-    where: { credential_id: Buffer.from(credential.id) },
+    where: { credential_id: credentialId },
     create: {
       child_id:      childId,
-      credential_id: Buffer.from(credential.id),
+      credential_id: credentialId,
       public_key:    Buffer.from(credential.publicKey),
       counter:       BigInt(credential.counter),
       transports:    (response as { response?: { transports?: string[] } }).response?.transports ?? [],
@@ -416,8 +420,8 @@ router.get('/webauthn/authenticate/options', webauthnLimiter, async (req, res): 
     rpID: rpId(),
     userVerification: 'required',
     allowCredentials: credentials.map((c) => ({
-      id: c.credential_id,
-      transports: (c.transports ?? []) as AuthenticatorTransport[],
+      id: Buffer.from(c.credential_id).toString('base64url'),
+      transports: (c.transports ?? []) as AuthenticatorTransportFuture[],
     })),
   });
 
@@ -458,16 +462,16 @@ router.post('/webauthn/authenticate/verify', webauthnLimiter, async (req, res): 
   let verification;
   try {
     verification = await verifyAuthenticationResponse({
-      response: response as AuthenticationResponseJSON,
+      response: response as unknown as AuthenticationResponseJSON,
       expectedChallenge: challenge,
       expectedOrigin: expectedOrigin(),
       expectedRPID: rpId(),
       requireUserVerification: true,
       credential: {
-        id: storedCredential.credential_id,
-        publicKey: storedCredential.public_key,
+        id: Buffer.from(storedCredential.credential_id).toString('base64url'),
+        publicKey: new Uint8Array(storedCredential.public_key),
         counter: Number(storedCredential.counter),
-        transports: (storedCredential.transports ?? []) as AuthenticatorTransport[],
+        transports: (storedCredential.transports ?? []) as AuthenticatorTransportFuture[],
       },
     });
   } catch (err) {
@@ -483,7 +487,9 @@ router.post('/webauthn/authenticate/verify', webauthnLimiter, async (req, res): 
 
   // Counter must have advanced (replay attack protection)
   const newCounter = verification.authenticationInfo.newCounter;
-  if (newCounter <= Number(storedCredential.counter)) {
+  // Many authenticators (Apple Face ID / Touch ID, synced passkeys) always report 0.
+  const oldCounter = Number(storedCredential.counter);
+  if ((newCounter !== 0 || oldCounter !== 0) && newCounter <= oldCounter) {
     res.status(401).json({ error: { code: 'COUNTER_NOT_ADVANCED', message: 'Possible replay attack detected' } });
     return;
   }

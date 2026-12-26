@@ -12,6 +12,7 @@
  */
 
 import { motion, useReducedMotion, useAnimation } from 'framer-motion';
+import type { MotionStyle } from 'framer-motion';
 import { useEffect } from 'react';
 
 export type CharacterMood = 'idle' | 'wave' | 'speaking' | 'celebrate' | 'oops';
@@ -80,7 +81,8 @@ export default function AstroSvg({ mood = 'idle', size = 180, className, style }
         await armRCtrl.start({ rotate: 0, transition: { duration: 0.6, ease: 'easeOut' } });
       }
     }
-    doWave();
+    // The character can leave the screen mid-wave; that is not an error.
+    doWave().catch(() => {});
     return () => { cancelled = true; };
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mood, noMotion]);
@@ -132,7 +134,7 @@ export default function AstroSvg({ mood = 'idle', size = 180, className, style }
       width={size}
       height={size}
       className={className}
-      style={{ display: 'block', overflow: 'visible', ...style }}
+      style={{ display: 'block', overflow: 'visible', ...style } as MotionStyle}
       aria-hidden="true"
       animate={rootAnim}
     >

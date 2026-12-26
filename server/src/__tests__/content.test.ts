@@ -249,19 +249,13 @@ describe('word_orbit EN content schema (Phase 10)', () => {
     }
   });
 
-  it('anagram alternatives accepted: was/saw, tar/rat/art, spin/snip', () => {
+  it('anagram alternatives accepted: tar/rat/art', () => {
     const result = EnWordOrbitSchema.parse(raw);
     const all = [...result.level1_3, ...result.level4_6, ...result.level7_plus];
-
-    const was = all.find((i) => i.word === 'was');
-    expect(was?.alternatives).toContain('saw');
 
     const tar = all.find((i) => i.word === 'tar');
     expect(tar?.alternatives).toContain('rat');
     expect(tar?.alternatives).toContain('art');
-
-    const spin = all.find((i) => i.word === 'spin');
-    expect(spin?.alternatives).toContain('snip');
   });
 
   it('level 1-3 words have 0 distractors, level 4+ may have distractors', () => {

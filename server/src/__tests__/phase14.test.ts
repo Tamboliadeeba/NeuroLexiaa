@@ -69,6 +69,7 @@ vi.mock('../lib/prisma', () => ({
     childGameProgress: {
       findUnique: (o: unknown) => mockChildProgress('findUnique', o),
       upsert:     (o: unknown) => mockChildProgress('upsert',     o),
+      update:     (o: unknown) => mockChildProgress('update',     o),
     },
     unlock: {
       findUnique: (o: unknown) => mockUnlock('findUnique', o),

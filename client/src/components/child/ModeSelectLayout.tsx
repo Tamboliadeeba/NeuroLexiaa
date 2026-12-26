@@ -32,6 +32,7 @@
 
 import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
+import type { MotionStyle } from 'framer-motion';
 import CharacterAvatar from '../child/characters/CharacterAvatar';
 
 // ── CSS injected once ────────────────────────────────────────────────────────
@@ -360,7 +361,7 @@ function ModeCard({ card, reduced, lang }: { card: CardDef; reduced: boolean; la
         '--card-accent':   card.accent,
         '--card-accent-2': card.accent2 ?? card.accent,
         '--card-glow':     `${card.accent}80`,
-      } as React.CSSProperties}
+      } as MotionStyle}
     >
       {/* ── Faint star particles inside card ── */}
       <svg style={{ position:'absolute', inset:0, width:'100%', height:'100%', pointerEvents:'none', opacity:0.06 }}

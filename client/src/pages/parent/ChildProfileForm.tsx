@@ -112,7 +112,7 @@ function BiometricSection({ childId, childName }: { childId: string; childName: 
       const options = optRes.data;
 
       // 2. Start browser WebAuthn registration (shows biometric prompt)
-      const regResponse = await startRegistration(options);
+      const regResponse = await startRegistration({ optionsJSON: options });
 
       // 3. Verify with server
       const verifyRes = await api.post('/api/auth/webauthn/register/verify', {

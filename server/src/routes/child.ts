@@ -7,7 +7,7 @@ import { requireChild } from '../middleware/authMiddleware';
 import { pinOverrideLimiter } from '../middleware/rateLimiter';
 import { computePoints } from '../lib/pointsFormula';
 import { POINT_COSTS, ALL_UNLOCK_KEYS, unlockTypeFromKey } from '../lib/pointCosts';
-import { computeStars } from '@shared/starRating';
+import { computeStars } from '../../../shared/starRating';
 
 const router = Router();
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon dog</title>
+  <defs>
+    <radialGradient id="dog_body" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8803a"/>
+      <stop offset="100%" stop-color="#8c4c10"/>
+    </radialGradient>
+    <radialGradient id="dog_belly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5dbb8"/>
+      <stop offset="100%" stop-color="#e0b870"/>
+    </radialGradient>
+    <radialGradient id="dog_eye" cx="35%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#704010"/>
+      <stop offset="100%" stop-color="#2a1800"/>
+    </radialGradient>
+  </defs>
+  <!-- Body -->
+  <ellipse cx="256" cy="345" rx="120" ry="108" fill="url(#dog_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Belly -->
+  <ellipse cx="256" cy="365" rx="62" ry="68" fill="url(#dog_belly)" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="256" cy="208" r="108" fill="url(#dog_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Floppy ears -->
+  <ellipse cx="172" cy="230" rx="38" ry="72" fill="#7a3808" stroke="#1a1a2e" stroke-width="3" transform="rotate(-15 172 230)"/>
+  <ellipse cx="340" cy="230" rx="38" ry="72" fill="#7a3808" stroke="#1a1a2e" stroke-width="3" transform="rotate(15 340 230)"/>
+  <!-- Snout -->
+  <ellipse cx="256" cy="245" rx="48" ry="34" fill="url(#dog_belly)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Nose -->
+  <ellipse cx="256" cy="228" rx="18" ry="13" fill="#1a1a2e"/>
+  <ellipse cx="249" cy="223" rx="5" ry="4" fill="rgba(255,255,255,0.5)"/>
+  <!-- Mouth -->
+  <path d="M 237 248 Q 256 264 275 248" fill="none" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 256 255 Q 256 268 256 270" fill="none" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Tongue -->
+  <ellipse cx="256" cy="278" rx="20" ry="18" fill="#e04070" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="256" y1="268" x2="256" y2="295" stroke="#c02050" stroke-width="2"/>
+  <!-- Eyes -->
+  <circle cx="220" cy="190" r="22" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="292" cy="190" r="22" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="222" cy="191" r="14" fill="url(#dog_eye)"/>
+  <circle cx="294" cy="191" r="14" fill="url(#dog_eye)"/>
+  <circle cx="218" cy="186" r="5" fill="white"/>
+  <circle cx="290" cy="186" r="5" fill="white"/>
+  <!-- Tail -->
+  <path d="M 370 300 Q 430 240 420 190 Q 415 160 440 150" fill="none" stroke="#c8803a" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 370 300 Q 430 240 420 190 Q 415 160 440 150" fill="none" stroke="#1a1a2e" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Legs -->
+  <rect x="180" y="420" width="48" height="52" rx="22" fill="url(#dog_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <rect x="284" y="420" width="48" height="52" rx="22" fill="url(#dog_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Spots -->
+  <circle cx="300" cy="330" r="22" fill="#7a3808" opacity="0.5"/>
+  <circle cx="210" cy="360" r="16" fill="#7a3808" opacity="0.4"/>
+</svg>

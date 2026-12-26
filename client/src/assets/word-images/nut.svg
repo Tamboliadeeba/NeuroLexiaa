@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- nut (bolt nut / acorn) — using acorn -->
+  <!-- shadow -->
+  <ellipse cx="60" cy="106" rx="22" ry="5" fill="rgba(0,0,0,0.12)"/>
+  <!-- acorn cap -->
+  <ellipse cx="60" cy="52" rx="22" ry="14" fill="#8b6914"/>
+  <!-- cap texture bumps -->
+  <ellipse cx="44" cy="52" rx="5" ry="10" fill="#7a5a10" opacity="0.4"/>
+  <ellipse cx="60" cy="50" rx="5" ry="10" fill="#7a5a10" opacity="0.4"/>
+  <ellipse cx="76" cy="52" rx="5" ry="10" fill="#7a5a10" opacity="0.4"/>
+  <!-- cap rim -->
+  <rect x="38" y="60" width="44" height="6" rx="3" fill="#7a5a10"/>
+  <!-- stem -->
+  <line x1="60" y1="40" x2="60" y2="30" stroke="#5a3e28" stroke-width="3" stroke-linecap="round"/>
+  <path d="M60 30 Q62 22 68 20" fill="none" stroke="#5a3e28" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M38 66 Q36 88 60 92 Q84 88 82 66 Z" fill="#c8a870"/>
+  <!-- body highlight -->
+  <ellipse cx="52" cy="76" rx="5" ry="10" fill="rgba(255,255,255,0.2)"/>
+</svg>

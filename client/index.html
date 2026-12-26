@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroLexia — Galactic Learning</title>
+    <meta name="description" content="A gamified, space-themed learning platform for dyslexic children." />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!--
+      Preload the above-the-fold fonts so they are fetched with high priority
+      before the CSS parser encounters the @font-face rules.
+      OpenDyslexic is the default child font; Noto Sans Devanagari is needed
+      immediately when the language is Hindi.
+    -->
+    <link rel="preload" href="/fonts/OpenDyslexic-Regular.woff2"
+          as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="/fonts/OpenDyslexic-Bold.woff2"
+          as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="/fonts/NotoSansDevanagari-Regular.woff2"
+          as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="/fonts/NotoSansDevanagari-Bold.woff2"
+          as="font" type="font/woff2" crossorigin="anonymous" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

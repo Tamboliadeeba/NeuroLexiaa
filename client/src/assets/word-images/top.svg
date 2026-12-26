@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon spinning top</title>
+  <defs>
+    <linearGradient id="top_body" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ee4422"/>
+      <stop offset="35%" stop-color="#4466ff"/>
+      <stop offset="65%" stop-color="#ee4422"/>
+      <stop offset="100%" stop-color="#4466ff"/>
+    </linearGradient>
+    <linearGradient id="top_shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.5)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <!-- Spin shadow/base -->
+  <ellipse cx="256" cy="446" rx="44" ry="12" fill="#1a1a2e" opacity="0.25"/>
+  <!-- Top body — cone shape -->
+  <path d="M 256 448 L 130 220 Q 128 140 256 120 Q 384 140 382 220 Z"
+    fill="url(#top_body)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Shine -->
+  <path d="M 256 448 L 175 230 Q 174 160 220 138" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="22" stroke-linecap="round"/>
+  <!-- Spin lines at base -->
+  <ellipse cx="256" cy="415" rx="50" ry="14" fill="none" stroke="#1a1a2e" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Handle/knob at top -->
+  <ellipse cx="256" cy="122" rx="38" ry="20" fill="#ffe040" stroke="#1a1a2e" stroke-width="3"/>
+  <rect x="240" y="86" width="32" height="38" rx="14" fill="#ffe040" stroke="#1a1a2e" stroke-width="3"/>
+  <ellipse cx="256" cy="88" rx="18" ry="10" fill="#ffa020" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Stripes -->
+  <path d="M 160 230 Q 256 240 352 230" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="16"/>
+  <path d="M 148 280 Q 256 292 364 280" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="16"/>
+  <!-- Tip -->
+  <circle cx="256" cy="448" r="8" fill="#888" stroke="#1a1a2e" stroke-width="2"/>
+</svg>

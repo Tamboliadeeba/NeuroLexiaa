@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon ball</title>
+  <defs>
+    <radialGradient id="ball_fill" cx="38%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ff6644"/>
+      <stop offset="100%" stop-color="#cc1100"/>
+    </radialGradient>
+    <radialGradient id="ball_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9977" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#cc1100" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="260" cy="448" rx="130" ry="22" fill="#1a1a2e" opacity="0.22"/>
+  <!-- Glow -->
+  <circle cx="256" cy="256" r="210" fill="url(#ball_glow)"/>
+  <!-- Ball -->
+  <circle cx="256" cy="256" r="188" fill="url(#ball_fill)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Ball seam lines (classic sports ball) -->
+  <path d="M 256 68 Q 320 140 320 256 Q 320 372 256 444"
+    fill="none" stroke="white" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 256 68 Q 192 140 192 256 Q 192 372 256 444"
+    fill="none" stroke="white" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 68 256 Q 140 192 256 192 Q 372 192 444 256"
+    fill="none" stroke="white" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 68 256 Q 140 320 256 320 Q 372 320 444 256"
+    fill="none" stroke="white" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Highlight -->
+  <ellipse cx="198" cy="182" rx="52" ry="36" fill="rgba(255,255,255,0.4)" transform="rotate(-20 198 182)"/>
+</svg>

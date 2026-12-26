@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon sky with clouds</title>
+  <defs>
+    <linearGradient id="sky_bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a66dd"/>
+      <stop offset="100%" stop-color="#88ccff"/>
+    </linearGradient>
+    <radialGradient id="sky_sun" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#fffacc"/>
+      <stop offset="100%" stop-color="#f5c000"/>
+    </radialGradient>
+  </defs>
+  <!-- Sky background oval -->
+  <ellipse cx="256" cy="256" r="230" fill="url(#sky_bg)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Sun upper-right -->
+  <circle cx="370" cy="148" r="55" fill="url(#sky_sun)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Sun rays -->
+  <g stroke="#f5c000" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <line x1="370" y1="82" x2="370" y2="68"/>
+    <line x1="420" y1="98" x2="430" y2="88"/>
+    <line x1="436" y1="148" x2="452" y2="148"/>
+    <line x1="420" y1="198" x2="430" y2="208"/>
+    <line x1="320" y1="98" x2="310" y2="88"/>
+    <line x1="304" y1="148" x2="288" y2="148"/>
+  </g>
+  <!-- Cloud 1 -->
+  <circle cx="155" cy="218" r="46" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="198" cy="200" r="58" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="245" cy="215" r="48" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <ellipse cx="198" cy="248" rx="98" ry="32" fill="white"/>
+  <!-- Cloud 2 -->
+  <circle cx="295" cy="320" r="36" fill="rgba(255,255,255,0.85)" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="330" cy="308" r="44" fill="rgba(255,255,255,0.85)" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="365" cy="318" r="38" fill="rgba(255,255,255,0.85)" stroke="#1a1a2e" stroke-width="2"/>
+  <ellipse cx="330" cy="342" rx="78" ry="25" fill="rgba(255,255,255,0.85)"/>
+  <!-- Small birds in sky -->
+  <path d="M 120 160 Q 128 152 136 160" fill="none" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 140 178 Q 148 170 156 178" fill="none" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

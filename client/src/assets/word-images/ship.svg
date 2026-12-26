@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon sailing ship</title>
+  <defs>
+    <linearGradient id="ship_hull" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8844cc"/>
+      <stop offset="100%" stop-color="#441188"/>
+    </linearGradient>
+    <linearGradient id="ship_sail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d0e8ff"/>
+    </linearGradient>
+    <linearGradient id="ship_water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2266cc"/>
+      <stop offset="100%" stop-color="#113388"/>
+    </linearGradient>
+  </defs>
+  <!-- Water waves -->
+  <path d="M 48 400 Q 128 380 208 400 Q 288 420 368 400 Q 448 380 464 400 L 464 460 L 48 460 Z"
+    fill="url(#ship_water)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <path d="M 48 400 Q 128 380 208 400 Q 288 420 368 400 Q 448 380 464 400"
+    fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Hull -->
+  <path d="M 110 350 L 140 400 L 372 400 L 402 350 Z"
+    fill="url(#ship_hull)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M 110 350 L 402 350" fill="none" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Portholes -->
+  <circle cx="188" cy="375" r="16" fill="#aaddff" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="256" cy="375" r="16" fill="#aaddff" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="324" cy="375" r="16" fill="#aaddff" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Mast -->
+  <rect x="250" y="140" width="12" height="214" rx="5" fill="#6633aa" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Main sail -->
+  <path d="M 262 148 L 380 200 L 380 330 L 262 330 Z"
+    fill="url(#ship_sail)" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Sail details -->
+  <path d="M 262 210 L 380 240" fill="none" stroke="rgba(100,100,200,0.3)" stroke-width="2"/>
+  <path d="M 262 270 L 380 290" fill="none" stroke="rgba(100,100,200,0.3)" stroke-width="2"/>
+  <!-- Fore sail -->
+  <path d="M 250 168 L 130 230 L 250 310 Z"
+    fill="url(#ship_sail)" stroke="#1a1a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Flag -->
+  <polygon points="262,140 320,158 262,176" fill="#ff3344" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Stars on sail -->
+  <polygon points="330,220 334,232 346,232 337,240 340,252 330,244 320,252 323,240 314,232 326,232"
+    fill="#ffe040" opacity="0.6"/>
+</svg>

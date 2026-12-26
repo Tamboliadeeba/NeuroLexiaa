@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon white cloud</title>
+  <defs>
+    <radialGradient id="cloud_body" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c8d8ee"/>
+    </radialGradient>
+    <radialGradient id="cloud_shadow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#b0c4e0"/>
+      <stop offset="100%" stop-color="#8aaccc"/>
+    </radialGradient>
+  </defs>
+  <!-- Cloud shadow bottom -->
+  <ellipse cx="256" cy="350" rx="195" ry="22" fill="#8aaccc" opacity="0.3"/>
+  <!-- Cloud base flat -->
+  <ellipse cx="256" cy="325" rx="178" ry="52" fill="url(#cloud_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Cloud puffs -->
+  <circle cx="168" cy="295" r="68" fill="url(#cloud_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="256" cy="268" r="88" fill="url(#cloud_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="344" cy="292" r="72" fill="url(#cloud_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Cover seams -->
+  <ellipse cx="205" cy="310" rx="60" ry="30" fill="url(#cloud_body)"/>
+  <ellipse cx="310" cy="308" rx="60" ry="30" fill="url(#cloud_body)"/>
+  <!-- Shadow under puffs -->
+  <ellipse cx="256" cy="345" rx="155" ry="18" fill="url(#cloud_shadow)" opacity="0.25"/>
+  <!-- Highlight on top puff -->
+  <ellipse cx="238" cy="248" rx="35" ry="22" fill="rgba(255,255,255,0.7)"/>
+</svg>

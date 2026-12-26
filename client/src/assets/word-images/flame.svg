@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon flame</title>
+  <defs>
+    <radialGradient id="flame_core" cx="50%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#ffe040"/>
+      <stop offset="50%" stop-color="#ff6600"/>
+      <stop offset="100%" stop-color="#cc1100"/>
+    </radialGradient>
+    <radialGradient id="flame_inner" cx="50%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#fffacc"/>
+      <stop offset="100%" stop-color="#ffe040"/>
+    </radialGradient>
+  </defs>
+  <!-- Base glow -->
+  <ellipse cx="256" cy="430" rx="120" ry="40" fill="#ff6600" opacity="0.25"/>
+  <!-- Outer flame -->
+  <path d="M 256 80 Q 310 140 330 200 Q 360 150 350 220 Q 370 180 390 230 Q 420 300 390 370 Q 365 420 310 440 Q 285 450 256 452 Q 227 450 202 440 Q 147 420 122 370 Q 92 300 122 230 Q 142 180 162 220 Q 152 150 182 200 Q 202 140 256 80 Z"
+    fill="url(#flame_core)" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Inner flame -->
+  <path d="M 256 145 Q 290 190 305 240 Q 325 200 318 260 Q 345 230 345 290 Q 345 360 295 400 Q 278 415 256 418 Q 234 415 217 400 Q 167 360 167 290 Q 167 230 194 260 Q 187 200 207 240 Q 222 190 256 145 Z"
+    fill="url(#flame_inner)" opacity="0.9"/>
+  <!-- Bright centre core -->
+  <path d="M 256 220 Q 272 260 276 310 Q 276 370 256 390 Q 236 370 236 310 Q 240 260 256 220 Z"
+    fill="white" opacity="0.6"/>
+</svg>

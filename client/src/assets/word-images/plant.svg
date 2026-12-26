@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon potted plant</title>
+  <defs>
+    <radialGradient id="plant_pot" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#dd7733"/>
+      <stop offset="100%" stop-color="#994411"/>
+    </radialGradient>
+    <radialGradient id="plant_leaf" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#60cc30"/>
+      <stop offset="100%" stop-color="#1a6600"/>
+    </radialGradient>
+  </defs>
+  <!-- Pot -->
+  <path d="M 178 340 L 165 450 Q 256 472 347 450 L 334 340 Z"
+    fill="url(#plant_pot)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Pot rim -->
+  <ellipse cx="256" cy="340" rx="80" ry="22" fill="#ee8844" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Pot soil -->
+  <ellipse cx="256" cy="340" rx="72" ry="18" fill="#5a3010" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Pot stripe -->
+  <path d="M 175 390 Q 256 404 337 390" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="10"/>
+  <!-- Stem -->
+  <path d="M 256 340 L 256 230" stroke="#2a7000" stroke-width="10" stroke-linecap="round"/>
+  <!-- Side stems -->
+  <path d="M 256 290 Q 210 255 190 215" stroke="#2a7000" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M 256 270 Q 302 235 322 195" stroke="#2a7000" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M 256 310 Q 200 280 180 260" stroke="#2a7000" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Leaves -->
+  <ellipse cx="218" cy="190" rx="55" ry="32" fill="url(#plant_leaf)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-35 218 190)"/>
+  <ellipse cx="294" cy="175" rx="55" ry="32" fill="url(#plant_leaf)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(35 294 175)"/>
+  <ellipse cx="256" cy="160" rx="48" ry="28" fill="url(#plant_leaf)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(0 256 160)"/>
+  <ellipse cx="185" cy="248" rx="42" ry="26" fill="url(#plant_leaf)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-55 185 248)"/>
+  <ellipse cx="327" cy="240" rx="42" ry="26" fill="url(#plant_leaf)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(55 327 240)"/>
+  <!-- Leaf veins -->
+  <line x1="256" y1="160" x2="256" y2="144" stroke="rgba(20,80,0,0.4)" stroke-width="2"/>
+  <!-- Small flower bud at top -->
+  <circle cx="256" cy="136" r="18" fill="#ff88aa" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="256" cy="128" r="10" fill="#ffcc22" stroke="#1a1a2e" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon dream thought bubble</title>
+  <defs>
+    <radialGradient id="dream_bubble" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#e8d8ff"/>
+      <stop offset="100%" stop-color="#a080cc"/>
+    </radialGradient>
+    <radialGradient id="dream_star" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffe880"/>
+      <stop offset="100%" stop-color="#f0a000"/>
+    </radialGradient>
+  </defs>
+  <!-- Thought bubble dots at bottom -->
+  <circle cx="200" cy="420" r="14" fill="#c0a0e0" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="230" cy="395" r="18" fill="#c8aae8" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="258" cy="368" r="23" fill="#d0b4f0" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Main cloud bubble -->
+  <circle cx="185" cy="280" r="68" fill="url(#dream_bubble)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="256" cy="240" r="92" fill="url(#dream_bubble)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="330" cy="278" r="74" fill="url(#dream_bubble)" stroke="#1a1a2e" stroke-width="3"/>
+  <ellipse cx="256" cy="335" rx="145" ry="48" fill="url(#dream_bubble)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Cover internal seams -->
+  <ellipse cx="216" cy="316" rx="60" ry="28" fill="#d8c4f8" stroke="none"/>
+  <ellipse cx="296" cy="318" rx="55" ry="28" fill="#d8c4f8" stroke="none"/>
+  <!-- Stars inside bubble -->
+  <polygon points="256,188 261,202 276,202 264,211 269,226 256,217 243,226 248,211 236,202 251,202"
+    fill="url(#dream_star)" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="196,264 200,274 210,274 203,281 206,292 196,285 186,292 189,281 182,274 192,274"
+    fill="url(#dream_star)" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polygon points="316,258 320,268 330,268 323,275 326,286 316,279 306,286 309,275 302,268 312,268"
+    fill="url(#dream_star)" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Crescent moon inside bubble -->
+  <path d="M 255 302 A 22 22 0 1 1 255 345 A 15 15 0 1 0 255 302 Z"
+    fill="#ffe060" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Bubble highlight -->
+  <ellipse cx="218" cy="225" rx="30" ry="20" fill="rgba(255,255,255,0.45)" transform="rotate(-20 218 225)"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- web / spider web -->
+  <!-- radial lines -->
+  <line x1="60" y1="60" x2="60" y2="16" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="96" y2="30" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="104" y2="60" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="96" y2="90" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="60" y2="104" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="24" y2="90" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="16" y2="60" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <line x1="60" y1="60" x2="24" y2="30" stroke="rgba(200,220,255,0.8)" stroke-width="1.5"/>
+  <!-- concentric hexagons (rings) -->
+  <polygon points="60,46 71,51 71,60 60,65 49,60 49,51" fill="none" stroke="rgba(200,220,255,0.7)" stroke-width="1.5"/>
+  <polygon points="60,34 78,43 78,60 60,69 42,60 42,43" fill="none" stroke="rgba(200,220,255,0.65)" stroke-width="1.5"/>
+  <polygon points="60,22 85,35 85,60 60,73 35,60 35,35" fill="none" stroke="rgba(200,220,255,0.55)" stroke-width="1.5"/>
+  <!-- spider -->
+  <circle cx="60" cy="60" r="5" fill="#7b61ff"/>
+  <!-- spider legs -->
+  <line x1="55" y1="58" x2="48" y2="54" stroke="#7b61ff" stroke-width="1.5"/>
+  <line x1="55" y1="62" x2="48" y2="66" stroke="#7b61ff" stroke-width="1.5"/>
+  <line x1="65" y1="58" x2="72" y2="54" stroke="#7b61ff" stroke-width="1.5"/>
+  <line x1="65" y1="62" x2="72" y2="66" stroke="#7b61ff" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon frog</title>
+  <defs>
+    <radialGradient id="frog_body" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#60cc30"/>
+      <stop offset="100%" stop-color="#206800"/>
+    </radialGradient>
+    <radialGradient id="frog_belly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c0f080"/>
+      <stop offset="100%" stop-color="#80c040"/>
+    </radialGradient>
+  </defs>
+  <!-- Back legs -->
+  <ellipse cx="160" cy="410" rx="70" ry="34" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="3" transform="rotate(-20 160 410)"/>
+  <ellipse cx="352" cy="410" rx="70" ry="34" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="3" transform="rotate(20 352 410)"/>
+  <!-- Feet webbing -->
+  <path d="M 120 418 Q 110 440 98 445 Q 108 428 125 432 Z" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="2"/>
+  <path d="M 392 418 Q 402 440 414 445 Q 404 428 387 432 Z" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Body -->
+  <ellipse cx="256" cy="335" rx="148" ry="118" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Belly -->
+  <ellipse cx="256" cy="355" rx="85" ry="82" fill="url(#frog_belly)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Front arms -->
+  <ellipse cx="130" cy="360" rx="34" ry="56" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(20 130 360)"/>
+  <ellipse cx="382" cy="360" rx="34" ry="56" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-20 382 360)"/>
+  <!-- Head (merged with body top) -->
+  <ellipse cx="256" cy="244" rx="142" ry="100" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Eye bumps -->
+  <circle cx="185" cy="188" r="40" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="327" cy="188" r="40" fill="url(#frog_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Eyes -->
+  <circle cx="185" cy="188" r="28" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="327" cy="188" r="28" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="187" cy="190" r="18" fill="#1a1a2e"/>
+  <circle cx="329" cy="190" r="18" fill="#1a1a2e"/>
+  <circle cx="183" cy="183" r="6" fill="white"/>
+  <circle cx="325" cy="183" r="6" fill="white"/>
+  <!-- Smile -->
+  <path d="M 190 272 Q 256 310 322 272" fill="none" stroke="#1a1a2e" stroke-width="4" stroke-linecap="round"/>
+  <!-- Nostril dots -->
+  <circle cx="242" cy="250" r="6" fill="#1a1a2e"/>
+  <circle cx="270" cy="250" r="6" fill="#1a1a2e"/>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "_note": "Echo Galaxy Hindi content — Phase 9. NEEDS NATIVE SPEAKER REVIEW.",
+  "_review": "CONTENT_REVIEW.md — hi/echo_galaxy.json",
+  "phase1_aksharas": [
+    { "target": "क", "accepted": ["क", "ka", "k"], "confusable": [{"word":"ख","category":"ka_kha_swap"}], "phoneme_category": "ka_kha_swap", "akshara_length": 1 },
+    { "target": "ग", "accepted": ["ग", "ga", "g"], "confusable": [{"word":"घ","category":"ga_gha_swap"}], "phoneme_category": "ga_gha_swap", "akshara_length": 1 },
+    { "target": "च", "accepted": ["च", "cha", "ch"], "confusable": [{"word":"छ","category":"cha_chha_swap"}], "phoneme_category": "cha_chha_swap", "akshara_length": 1 },
+    { "target": "ज", "accepted": ["ज", "ja", "j"], "confusable": [{"word":"झ","category":"ja_jha_swap"}], "phoneme_category": "ja_jha_swap", "akshara_length": 1 },
+    { "target": "त", "accepted": ["त", "ta", "t"], "confusable": [{"word":"थ","category":"ta_tha_swap"},{"word":"ट","category":"ta_ta_swap"}], "phoneme_category": "ta_tha_swap", "akshara_length": 1 },
+    { "target": "द", "accepted": ["द", "da", "d"], "confusable": [{"word":"ध","category":"da_dha_swap"}], "phoneme_category": "da_dha_swap", "akshara_length": 1 },
+    { "target": "न", "accepted": ["न", "na", "n"], "confusable": [{"word":"म","category":"na_ma_swap"}], "phoneme_category": "na_ma_swap", "akshara_length": 1 },
+    { "target": "प", "accepted": ["प", "pa", "p"], "confusable": [{"word":"फ","category":"pa_pha_swap"},{"word":"ब","category":"pa_ba_swap"}], "phoneme_category": "pa_pha_swap", "akshara_length": 1 },
+    { "target": "ब", "accepted": ["ब", "ba", "b"], "confusable": [{"word":"प","category":"pa_ba_swap"},{"word":"व","category":"ba_va_swap"}], "phoneme_category": "pa_ba_swap", "akshara_length": 1 },
+    { "target": "म", "accepted": ["म", "ma", "m"], "confusable": [{"word":"न","category":"na_ma_swap"}], "phoneme_category": "na_ma_swap", "akshara_length": 1 },
+    { "target": "र", "accepted": ["र", "ra", "r"], "confusable": [], "phoneme_category": null, "akshara_length": 1 },
+    { "target": "स", "accepted": ["स", "sa", "s"], "confusable": [{"word":"श","category":"sa_sha_swap"},{"word":"ष","category":"sa_sha_swap"}], "phoneme_category": "sa_sha_swap", "akshara_length": 1 },
+    { "target": "ह", "accepted": ["ह", "ha", "h"], "confusable": [], "phoneme_category": null, "akshara_length": 1 }
+  ],
+  "phase2_words": [
+    { "target": "कमल", "accepted": ["कमल", "kamal", "camal"], "confusable": [{"word":"गमल","category":"ka_ga_swap"}], "phoneme_category": "ka_ga_swap", "akshara_length": 3 },
+    { "target": "घर", "accepted": ["घर", "ghar", "ghara"], "confusable": [{"word":"गर","category":"ga_gha_swap"}], "phoneme_category": "ga_gha_swap", "akshara_length": 2 },
+    { "target": "पल", "accepted": ["पल", "pal"], "confusable": [{"word":"बल","category":"pa_ba_swap"},{"word":"फल","category":"pa_pha_swap"}], "phoneme_category": "pa_ba_swap", "akshara_length": 2 },
+    { "target": "नल", "accepted": ["नल", "nal"], "confusable": [{"word":"मल","category":"na_ma_swap"}], "phoneme_category": "na_ma_swap", "akshara_length": 2 },
+    { "target": "तन", "accepted": ["तन", "tan"], "confusable": [{"word":"दन","category":"ta_da_swap"}], "phoneme_category": "ta_da_swap", "akshara_length": 2 },
+    { "target": "जल", "accepted": ["जल", "jal"], "confusable": [], "phoneme_category": null, "akshara_length": 2 },
+    { "target": "सड़क", "accepted": ["सड़क", "sadak", "sarak"], "confusable": [], "phoneme_category": null, "akshara_length": 3 },
+    { "target": "मन", "accepted": ["मन", "man"], "confusable": [{"word":"नन","category":"na_ma_swap"}], "phoneme_category": "na_ma_swap", "akshara_length": 2 },
+    { "target": "रात", "accepted": ["रात", "raat", "rat"], "confusable": [], "phoneme_category": null, "akshara_length": 2 },
+    { "target": "बात", "accepted": ["बात", "baat", "bat"], "confusable": [{"word":"पात","category":"pa_ba_swap"},{"word":"वात","category":"ba_va_swap"}], "phoneme_category": "pa_ba_swap", "akshara_length": 2 },
+    { "target": "हाथ", "accepted": ["हाथ", "haath", "hath"], "confusable": [], "phoneme_category": null, "akshara_length": 2 },
+    { "target": "दिन", "accepted": ["दिन", "din"], "confusable": [{"word":"धिन","category":"da_dha_swap"}], "phoneme_category": "da_dha_swap", "akshara_length": 2 },
+    { "target": "चाँद", "accepted": ["चाँद", "chand", "chaand"], "confusable": [], "phoneme_category": null, "akshara_length": 2 },
+    { "target": "गाना", "accepted": ["गाना", "gaana", "gana"], "confusable": [{"word":"काना","category":"ka_ga_swap"}], "phoneme_category": "ka_ga_swap", "akshara_length": 3 },
+    { "target": "सपना", "accepted": ["सपना", "sapna"], "confusable": [], "phoneme_category": null, "akshara_length": 3 }
+  ],
+  "phase3_words": [
+    { "target": "आकाश", "accepted": ["आकाश", "aakash", "akash"], "confusable": [], "phoneme_category": null, "akshara_length": 3 },
+    { "target": "तारे", "accepted": ["तारे", "taare", "tare"], "confusable": [], "phoneme_category": null, "akshara_length": 3 },
+    { "target": "बादल", "accepted": ["बादल", "baadal", "badal"], "confusable": [{"word":"पादल","category":"pa_ba_swap"}], "phoneme_category": "pa_ba_swap", "akshara_length": 3 },
+    { "target": "धरती", "accepted": ["धरती", "dharti", "dhartee"], "confusable": [{"word":"दरती","category":"da_dha_swap"}], "phoneme_category": "da_dha_swap", "akshara_length": 3 },
+    { "target": "सितारा", "accepted": ["सितारा", "sitaara", "sitara"], "confusable": [], "phoneme_category": null, "akshara_length": 4 },
+    { "target": "गहरा", "accepted": ["गहरा", "gahraa", "gahra"], "confusable": [{"word":"कहरा","category":"ka_ga_swap"}], "phoneme_category": "ka_ga_swap", "akshara_length": 3 },
+    { "target": "नदी", "accepted": ["नदी", "nadi", "nadee"], "confusable": [{"word":"मदी","category":"na_ma_swap"}], "phoneme_category": "na_ma_swap", "akshara_length": 3 },
+    { "target": "पानी", "accepted": ["पानी", "paani", "pani"], "confusable": [{"word":"बानी","category":"pa_ba_swap"}], "phoneme_category": "pa_ba_swap", "akshara_length": 3 }
+  ]
+}

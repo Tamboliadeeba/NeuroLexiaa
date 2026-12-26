@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- jug -->
+  <!-- shadow -->
+  <ellipse cx="58" cy="106" rx="28" ry="5" fill="rgba(0,0,0,0.15)"/>
+  <!-- body -->
+  <path d="M34 52 Q30 88 30 96 Q30 102 58 102 Q86 102 84 96 Q82 88 82 52 Z" fill="#69db7c" opacity="0.9"/>
+  <!-- body highlight -->
+  <path d="M38 52 Q35 80 36 96 Q36 100 46 100 Q46 80 42 52Z" fill="rgba(255,255,255,0.2)"/>
+  <!-- neck -->
+  <rect x="38" y="38" width="40" height="18" rx="6" fill="#50c060"/>
+  <!-- mouth -->
+  <path d="M36 38 Q36 30 58 28 Q80 30 80 38" fill="#3aaa4a" stroke="none"/>
+  <!-- spout -->
+  <path d="M82 52 Q96 50 96 58 Q96 66 82 64" fill="#50c060"/>
+  <!-- handle -->
+  <path d="M34 56 Q18 56 18 68 Q18 80 34 78" fill="none" stroke="#50c060" stroke-width="7" stroke-linecap="round"/>
+  <!-- liquid fill line -->
+  <ellipse cx="58" cy="52" rx="22" ry="6" fill="#3aaa4a" opacity="0.8"/>
+</svg>

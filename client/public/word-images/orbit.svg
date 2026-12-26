@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon orbit — planet with moon orbiting</title>
+  <defs>
+    <radialGradient id="orbit_planet" cx="40%" cy="35%" r="58%">
+      <stop offset="0%" stop-color="#4488ff"/>
+      <stop offset="100%" stop-color="#1122aa"/>
+    </radialGradient>
+    <radialGradient id="orbit_moon" cx="35%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e0e0e0"/>
+      <stop offset="100%" stop-color="#909090"/>
+    </radialGradient>
+  </defs>
+  <!-- Stars -->
+  <circle cx="80" cy="100" r="3" fill="white"/>
+  <circle cx="440" cy="130" r="2.5" fill="white"/>
+  <circle cx="420" cy="400" r="3" fill="white"/>
+  <circle cx="70" cy="380" r="2.5" fill="white"/>
+  <circle cx="460" cy="260" r="2" fill="white"/>
+  <!-- Orbit path ellipse -->
+  <ellipse cx="256" cy="256" rx="210" ry="90" fill="none" stroke="rgba(100,160,255,0.4)" stroke-width="2.5" stroke-dasharray="14 8"/>
+  <!-- Planet -->
+  <circle cx="256" cy="280" r="130" fill="url(#orbit_planet)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Planet surface bands -->
+  <ellipse cx="256" cy="255" rx="124" ry="18" fill="rgba(100,180,255,0.25)"/>
+  <ellipse cx="256" cy="295" rx="120" ry="14" fill="rgba(20,40,150,0.3)"/>
+  <!-- Planet shine -->
+  <ellipse cx="218" cy="222" rx="40" ry="28" fill="rgba(255,255,255,0.22)" transform="rotate(-18 218 222)"/>
+  <!-- Moon on orbit path (upper right) -->
+  <circle cx="450" cy="200" r="36" fill="url(#orbit_moon)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Moon craters -->
+  <circle cx="438" cy="192" r="9" fill="none" stroke="rgba(80,80,80,0.4)" stroke-width="2"/>
+  <circle cx="458" cy="210" r="6" fill="none" stroke="rgba(80,80,80,0.35)" stroke-width="1.5"/>
+  <!-- Moon shine -->
+  <ellipse cx="441" cy="188" rx="10" ry="7" fill="rgba(255,255,255,0.4)"/>
+</svg>

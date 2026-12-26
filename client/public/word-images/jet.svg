@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- jet plane -->
+  <!-- fuselage -->
+  <ellipse cx="60" cy="60" rx="44" ry="12" fill="#e8eaf6"/>
+  <!-- nose cone -->
+  <path d="M104 60 L88 52 L88 68 Z" fill="#c0c4d8"/>
+  <!-- tail -->
+  <path d="M16 60 L28 54 L28 66 Z" fill="#c0c4d8"/>
+  <!-- cockpit -->
+  <ellipse cx="86" cy="56" rx="10" ry="7" fill="#87ceeb" opacity="0.8"/>
+  <!-- wings -->
+  <path d="M56 60 L44 32 L80 48 Z" fill="#d0d4e8"/>
+  <path d="M56 60 L44 88 L80 72 Z" fill="#d0d4e8"/>
+  <!-- wing stripe -->
+  <line x1="50" y1="44" x2="72" y2="52" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <!-- tail fin -->
+  <path d="M20 56 L14 38 L32 52 Z" fill="#c0c4d8"/>
+  <!-- engine -->
+  <ellipse cx="64" cy="60" rx="8" ry="12" fill="#9a9eb8" opacity="0.6"/>
+  <!-- afterburner glow -->
+  <path d="M16 57 L8 60 L16 63" fill="#ffd700" opacity="0.8"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon pin</title>
+  <defs>
+    <radialGradient id="pin_head" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ff6680"/>
+      <stop offset="100%" stop-color="#cc1133"/>
+    </radialGradient>
+    <linearGradient id="pin_shaft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8e8e8"/>
+      <stop offset="40%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a0a0a0"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="258" cy="468" rx="28" ry="10" fill="#1a1a2e" opacity="0.2"/>
+  <!-- Pin shaft -->
+  <rect x="244" y="185" width="24" height="280" rx="6" fill="url(#pin_shaft)" stroke="#888" stroke-width="2"/>
+  <!-- Tip -->
+  <polygon points="244,462 268,462 256,480" fill="#c0c0c0" stroke="#888" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Tip highlight -->
+  <polygon points="248,462 256,462 256,475" fill="rgba(255,255,255,0.6)"/>
+  <!-- Shaft reflection -->
+  <rect x="249" y="190" width="7" height="268" rx="3" fill="rgba(255,255,255,0.5)"/>
+  <!-- Head sphere -->
+  <circle cx="256" cy="148" r="72" fill="url(#pin_head)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Head shine -->
+  <ellipse cx="230" cy="120" rx="22" ry="18" fill="rgba(255,255,255,0.45)" transform="rotate(-20 230 120)"/>
+</svg>

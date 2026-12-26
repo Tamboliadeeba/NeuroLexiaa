@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- ant -->
+  <!-- three body segments -->
+  <circle cx="60" cy="82" r="13" fill="#cc3300"/>
+  <circle cx="60" cy="62" r="10" fill="#cc3300"/>
+  <circle cx="60" cy="46" r="8" fill="#cc3300"/>
+  <!-- antennae -->
+  <path d="M56 40 Q48 28 40 24" fill="none" stroke="#cc3300" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="40" cy="24" r="3" fill="#cc3300"/>
+  <path d="M64 40 Q72 28 80 24" fill="none" stroke="#cc3300" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="24" r="3" fill="#cc3300"/>
+  <!-- legs (3 pairs) -->
+  <path d="M50 60 Q38 56 32 50" fill="none" stroke="#cc3300" stroke-width="2" stroke-linecap="round"/>
+  <path d="M70 60 Q82 56 88 50" fill="none" stroke="#cc3300" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50 66 Q36 64 30 62" fill="none" stroke="#cc3300" stroke-width="2" stroke-linecap="round"/>
+  <path d="M70 66 Q84 64 90 62" fill="none" stroke="#cc3300" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50 75 Q36 76 30 80" fill="none" stroke="#cc3300" stroke-width="2" stroke-linecap="round"/>
+  <path d="M70 75 Q84 76 90 80" fill="none" stroke="#cc3300" stroke-width="2" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="56" cy="44" r="2" fill="white"/>
+  <circle cx="64" cy="44" r="2" fill="white"/>
+</svg>

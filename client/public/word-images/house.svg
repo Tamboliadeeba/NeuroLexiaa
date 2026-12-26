@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon house</title>
+  <defs>
+    <linearGradient id="house_walls" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5e088"/>
+      <stop offset="100%" stop-color="#d4b840"/>
+    </linearGradient>
+    <linearGradient id="house_roof" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ee4433"/>
+      <stop offset="100%" stop-color="#aa1122"/>
+    </linearGradient>
+    <linearGradient id="house_door" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8844aa"/>
+      <stop offset="100%" stop-color="#5522aa"/>
+    </linearGradient>
+  </defs>
+  <!-- Ground shadow -->
+  <ellipse cx="256" cy="458" rx="170" ry="16" fill="#1a1a2e" opacity="0.18"/>
+  <!-- House walls -->
+  <rect x="108" y="250" width="296" height="205" rx="8" fill="url(#house_walls)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Roof -->
+  <polygon points="80,256 256,110 432,256" fill="url(#house_roof)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Roof underline -->
+  <line x1="80" y1="256" x2="432" y2="256" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Chimney -->
+  <rect x="330" y="145" width="36" height="82" rx="6" fill="#cc3322" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Smoke puffs -->
+  <circle cx="348" cy="134" r="12" fill="#d0d0d0" stroke="#1a1a2e" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="358" cy="118" r="10" fill="#d0d0d0" stroke="#1a1a2e" stroke-width="1.5" opacity="0.5"/>
+  <!-- Left window -->
+  <rect x="138" y="285" width="72" height="66" rx="8" fill="#aaddff" stroke="#1a1a2e" stroke-width="2.5"/>
+  <line x1="174" y1="285" x2="174" y2="351" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="138" y1="318" x2="210" y2="318" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Right window -->
+  <rect x="302" y="285" width="72" height="66" rx="8" fill="#aaddff" stroke="#1a1a2e" stroke-width="2.5"/>
+  <line x1="338" y1="285" x2="338" y2="351" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="302" y1="318" x2="374" y2="318" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Door -->
+  <rect x="210" y="368" width="92" height="87" rx="10" fill="url(#house_door)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Door arch top -->
+  <path d="M 210 378 Q 256 355 302 378" fill="url(#house_door)" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Door knob -->
+  <circle cx="296" cy="412" r="8" fill="#ffe040" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Path to door -->
+  <rect x="228" y="454" width="56" height="8" rx="4" fill="#c0a040" stroke="#1a1a2e" stroke-width="1.5"/>
+</svg>

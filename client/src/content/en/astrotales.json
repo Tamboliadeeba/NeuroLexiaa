@@ -1,0 +1,94 @@
+{
+  "_note": "Astrotales English content — Phase 12 MVP. One story per level. Each sentence has words[] (canonical split) and accepted[] (per word, first entry is the target).",
+  "stories": [
+    {
+      "id": "en_story_1",
+      "title": "The Little Star",
+      "level": 1,
+      "sentences": [
+        {
+          "text": "A small rocket flew into space.",
+          "words": ["a", "small", "rocket", "flew", "into", "space"],
+          "accepted": [
+            ["a"],
+            ["small"],
+            ["rocket"],
+            ["flew", "fly", "flewed"],
+            ["into", "in", "onto"],
+            ["space"]
+          ]
+        },
+        {
+          "text": "It found a bright shining star.",
+          "words": ["it", "found", "a", "bright", "shining", "star"],
+          "accepted": [
+            ["it"],
+            ["found", "find"],
+            ["a"],
+            ["bright"],
+            ["shining", "shiny", "shine"],
+            ["star"]
+          ]
+        },
+        {
+          "text": "The star smiled and lit up the sky.",
+          "words": ["the", "star", "smiled", "and", "lit", "up", "the", "sky"],
+          "accepted": [
+            ["the"],
+            ["star"],
+            ["smiled", "smile"],
+            ["and"],
+            ["lit", "light"],
+            ["up"],
+            ["the"],
+            ["sky"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_story_2",
+      "title": "Astro the Explorer",
+      "level": 2,
+      "sentences": [
+        {
+          "text": "Astro put on a big space helmet.",
+          "words": ["astro", "put", "on", "a", "big", "space", "helmet"],
+          "accepted": [
+            ["astro"],
+            ["put"],
+            ["on"],
+            ["a"],
+            ["big"],
+            ["space"],
+            ["helmet"]
+          ]
+        },
+        {
+          "text": "She floated past a purple planet.",
+          "words": ["she", "floated", "past", "a", "purple", "planet"],
+          "accepted": [
+            ["she"],
+            ["floated", "float", "floating"],
+            ["past"],
+            ["a"],
+            ["purple"],
+            ["planet"]
+          ]
+        },
+        {
+          "text": "Astro waved hello to the moon.",
+          "words": ["astro", "waved", "hello", "to", "the", "moon"],
+          "accepted": [
+            ["astro"],
+            ["waved", "wave", "waving"],
+            ["hello", "hi"],
+            ["to"],
+            ["the"],
+            ["moon"]
+          ]
+        }
+      ]
+    }
+  ]
+}

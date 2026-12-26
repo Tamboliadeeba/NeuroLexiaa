@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon storm cloud with lightning</title>
+  <defs>
+    <radialGradient id="storm_cloud" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6677aa"/>
+      <stop offset="100%" stop-color="#2a3466"/>
+    </radialGradient>
+    <linearGradient id="storm_bolt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe040"/>
+      <stop offset="100%" stop-color="#ff9900"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark cloud bottom -->
+  <ellipse cx="256" cy="320" rx="185" ry="85" fill="#2a3466" stroke="#1a1a2e" stroke-width="3" opacity="0.8"/>
+  <!-- Main storm cloud -->
+  <path d="M 90 295 Q 90 230 148 220 Q 152 175 195 172 Q 205 142 240 140 Q 275 138 295 165 Q 325 155 348 178 Q 385 175 400 208 Q 430 215 422 265 Q 420 295 400 308 Q 350 330 256 332 Q 162 330 115 310 Q 90 300 90 295 Z"
+    fill="url(#storm_cloud)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Lightning bolt -->
+  <polygon points="278,332 248,398 268,398 238,470 310,386 286,386 316,332"
+    fill="url(#storm_bolt)" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Rain drops left -->
+  <ellipse cx="155" cy="365" rx="6" ry="14" fill="#6688cc" stroke="#1a1a2e" stroke-width="1.5"/>
+  <ellipse cx="172" cy="395" rx="6" ry="14" fill="#6688cc" stroke="#1a1a2e" stroke-width="1.5"/>
+  <ellipse cx="145" cy="410" rx="6" ry="14" fill="#6688cc" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Rain drops right -->
+  <ellipse cx="365" cy="360" rx="6" ry="14" fill="#6688cc" stroke="#1a1a2e" stroke-width="1.5"/>
+  <ellipse cx="380" cy="395" rx="6" ry="14" fill="#6688cc" stroke="#1a1a2e" stroke-width="1.5"/>
+  <ellipse cx="358" cy="418" rx="6" ry="14" fill="#6688cc" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Lightning glow -->
+  <polygon points="278,332 248,398 268,398 238,470 310,386 286,386 316,332"
+    fill="rgba(255,255,100,0.25)"/>
+</svg>

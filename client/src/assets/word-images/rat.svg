@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- rat -->
+  <!-- body -->
+  <ellipse cx="64" cy="74" rx="26" ry="20" fill="#9a9090"/>
+  <!-- head -->
+  <circle cx="38" cy="62" r="18" fill="#9a9090"/>
+  <!-- ears -->
+  <circle cx="38" cy="42" r="10" fill="#9a9090"/>
+  <circle cx="38" cy="42" r="7" fill="#ffb3c1"/>
+  <circle cx="54" cy="44" r="8" fill="#9a9090"/>
+  <circle cx="54" cy="44" r="5.5" fill="#ffb3c1"/>
+  <!-- snout -->
+  <ellipse cx="24" cy="68" rx="9" ry="6" fill="#888"/>
+  <!-- nose -->
+  <circle cx="17" cy="68" r="3" fill="#ff6b6b"/>
+  <!-- eye -->
+  <circle cx="34" cy="58" r="4" fill="#333"/>
+  <circle cx="35" cy="57" r="1.5" fill="white"/>
+  <!-- whiskers -->
+  <line x1="14" y1="64" x2="26" y2="66" stroke="#ccc" stroke-width="1.5"/>
+  <line x1="14" y1="68" x2="26" y2="68" stroke="#ccc" stroke-width="1.5"/>
+  <line x1="14" y1="72" x2="26" y2="70" stroke="#ccc" stroke-width="1.5"/>
+  <!-- tail -->
+  <path d="M90 74 Q106 72 108 84 Q110 94 100 96" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+  <!-- legs -->
+  <rect x="50" y="88" width="9" height="14" rx="4" fill="#888"/>
+  <rect x="62" y="90" width="9" height="12" rx="4" fill="#888"/>
+  <rect x="74" y="90" width="9" height="12" rx="4" fill="#888"/>
+</svg>

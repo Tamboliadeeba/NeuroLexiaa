@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon claw machine claw</title>
+  <defs>
+    <linearGradient id="claw_metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b0b8c8"/>
+      <stop offset="50%" stop-color="#e8eef8"/>
+      <stop offset="100%" stop-color="#8090a8"/>
+    </linearGradient>
+    <linearGradient id="claw_arm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9090b0"/>
+      <stop offset="50%" stop-color="#d0d8e8"/>
+      <stop offset="100%" stop-color="#6878a0"/>
+    </linearGradient>
+  </defs>
+  <!-- Cable/chain -->
+  <rect x="246" y="60" width="20" height="120" rx="8" fill="url(#claw_arm)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Claw housing -->
+  <ellipse cx="256" cy="200" rx="52" ry="32" fill="url(#claw_metal)" stroke="#1a1a2e" stroke-width="3"/>
+  <rect x="204" y="175" width="104" height="44" rx="18" fill="url(#claw_metal)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Claw arm left -->
+  <path d="M 224 218 Q 190 290 158 370 Q 148 395 160 415 Q 170 430 185 420 Q 200 410 210 390 Q 220 365 230 340"
+    fill="none" stroke="url(#claw_metal)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 224 218 Q 190 290 158 370 Q 148 395 160 415 Q 170 430 185 420 Q 200 410 210 390 Q 220 365 230 340"
+    fill="none" stroke="#1a1a2e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Claw arm centre -->
+  <path d="M 256 220 L 256 380 Q 256 410 256 425"
+    fill="none" stroke="url(#claw_metal)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 256 220 L 256 380 Q 256 410 256 425"
+    fill="none" stroke="#1a1a2e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Claw arm right -->
+  <path d="M 288 218 Q 322 290 354 370 Q 364 395 352 415 Q 342 430 327 420 Q 312 410 302 390 Q 292 365 282 340"
+    fill="none" stroke="url(#claw_metal)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 288 218 Q 322 290 354 370 Q 364 395 352 415 Q 342 430 327 420 Q 312 410 302 390 Q 292 365 282 340"
+    fill="none" stroke="#1a1a2e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Tip highlights -->
+  <circle cx="160" cy="416" r="10" fill="#c0c8d8" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="256" cy="424" r="10" fill="#c0c8d8" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="352" cy="416" r="10" fill="#c0c8d8" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Housing shine -->
+  <ellipse cx="238" cy="188" rx="20" ry="10" fill="rgba(255,255,255,0.4)"/>
+</svg>

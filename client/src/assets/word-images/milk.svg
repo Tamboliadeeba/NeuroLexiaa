@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon milk glass</title>
+  <defs>
+    <linearGradient id="milk_glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ddeeff"/>
+      <stop offset="50%" stop-color="#f8fdff"/>
+      <stop offset="100%" stop-color="#b0ccee"/>
+    </linearGradient>
+    <linearGradient id="milk_fill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eef8ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c8e8ff"/>
+    </linearGradient>
+  </defs>
+  <!-- Glass shadow -->
+  <ellipse cx="258" cy="444" rx="80" ry="15" fill="#1a1a2e" opacity="0.2"/>
+  <!-- Glass body -->
+  <path d="M 170 175 L 185 438 Q 256 455 327 438 L 342 175 Z"
+    fill="url(#milk_glass)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Milk fill inside -->
+  <path d="M 175 195 L 186 430 Q 256 446 326 430 L 337 195 Z"
+    fill="url(#milk_fill)" opacity="0.9"/>
+  <!-- Glass rim -->
+  <ellipse cx="256" cy="175" rx="86" ry="22" fill="#c0dcf0" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Milk surface rim -->
+  <ellipse cx="256" cy="195" rx="80" ry="18" fill="white" stroke="#aaccee" stroke-width="1.5"/>
+  <!-- Glass thickness left -->
+  <path d="M 170 175 L 175 195" stroke="#aaccee" stroke-width="2"/>
+  <path d="M 342 175 L 337 195" stroke="#aaccee" stroke-width="2"/>
+  <!-- Glass shine -->
+  <path d="M 185 210 Q 190 310 188 420" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Droplets on outside -->
+  <ellipse cx="325" cy="290" rx="8" ry="12" fill="rgba(200,230,255,0.6)" stroke="#aaccee" stroke-width="1.5"/>
+  <ellipse cx="318" cy="340" rx="6" ry="10" fill="rgba(200,230,255,0.5)" stroke="#aaccee" stroke-width="1"/>
+  <!-- Label / stripe on glass -->
+  <path d="M 178 295 Q 256 308 334 295 Q 334 315 256 328 Q 178 315 178 295 Z"
+    fill="rgba(100,180,255,0.15)"/>
+</svg>

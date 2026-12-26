@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- net / fishing net -->
+  <!-- frame -->
+  <path d="M20 32 L100 32 L90 98 L30 98 Z" fill="none" stroke="#7b61ff" stroke-width="3"/>
+  <!-- vertical lines -->
+  <line x1="42" y1="32" x2="35" y2="98" stroke="#7b61ff" stroke-width="1.5" opacity="0.7"/>
+  <line x1="60" y1="32" x2="60" y2="98" stroke="#7b61ff" stroke-width="1.5" opacity="0.7"/>
+  <line x1="78" y1="32" x2="85" y2="98" stroke="#7b61ff" stroke-width="1.5" opacity="0.7"/>
+  <!-- horizontal lines -->
+  <path d="M22 48 Q60 52 98 48" fill="none" stroke="#7b61ff" stroke-width="1.5" opacity="0.7"/>
+  <path d="M24 62 Q60 66 96 62" fill="none" stroke="#7b61ff" stroke-width="1.5" opacity="0.7"/>
+  <path d="M26 76 Q60 80 94 76" fill="none" stroke="#7b61ff" stroke-width="1.5" opacity="0.7"/>
+  <!-- handle -->
+  <rect x="54" y="16" width="12" height="20" rx="4" fill="#c8a870"/>
+  <!-- top bar -->
+  <rect x="16" y="30" width="88" height="6" rx="3" fill="#c8a870"/>
+</svg>

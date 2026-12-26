@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon pink lotus flower</title>
+  <defs>
+    <radialGradient id="lotus_petal" cx="50%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#ff88aa"/>
+      <stop offset="100%" stop-color="#dd3366"/>
+    </radialGradient>
+    <radialGradient id="lotus_centre" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe060"/>
+      <stop offset="100%" stop-color="#f09000"/>
+    </radialGradient>
+    <radialGradient id="lotus_leaf" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#40aa20"/>
+      <stop offset="100%" stop-color="#105000"/>
+    </radialGradient>
+  </defs>
+  <!-- Water surface -->
+  <ellipse cx="256" cy="390" rx="195" ry="38" fill="#2266aa" stroke="#1a1a2e" stroke-width="2.5" opacity="0.7"/>
+  <ellipse cx="256" cy="390" rx="195" ry="38" fill="rgba(100,180,255,0.3)"/>
+  <!-- Lily pad leaves -->
+  <ellipse cx="160" cy="390" rx="90" ry="42" fill="url(#lotus_leaf)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <ellipse cx="350" cy="390" rx="80" ry="38" fill="url(#lotus_leaf)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Leaf vein lines -->
+  <line x1="160" y1="390" x2="100" y2="362" stroke="rgba(10,80,0,0.4)" stroke-width="2"/>
+  <line x1="160" y1="390" x2="140" y2="350" stroke="rgba(10,80,0,0.4)" stroke-width="2"/>
+  <line x1="160" y1="390" x2="200" y2="356" stroke="rgba(10,80,0,0.4)" stroke-width="2"/>
+  <!-- Stem -->
+  <line x1="256" y1="390" x2="256" y2="310" stroke="#1a6600" stroke-width="10" stroke-linecap="round"/>
+  <!-- Outer petals (back) -->
+  <ellipse cx="256" cy="250" rx="42" ry="80" fill="url(#lotus_petal)" stroke="#1a1a2e" stroke-width="2.5" opacity="0.8" transform="rotate(-60 256 310)"/>
+  <ellipse cx="256" cy="250" rx="42" ry="80" fill="url(#lotus_petal)" stroke="#1a1a2e" stroke-width="2.5" opacity="0.8" transform="rotate(60 256 310)"/>
+  <ellipse cx="256" cy="250" rx="42" ry="80" fill="url(#lotus_petal)" stroke="#1a1a2e" stroke-width="2.5" opacity="0.8" transform="rotate(180 256 310)"/>
+  <!-- Inner petals (front) -->
+  <ellipse cx="256" cy="248" rx="40" ry="78" fill="url(#lotus_petal)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-30 256 310)"/>
+  <ellipse cx="256" cy="248" rx="40" ry="78" fill="url(#lotus_petal)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(30 256 310)"/>
+  <ellipse cx="256" cy="235" rx="36" ry="72" fill="url(#lotus_petal)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Centre -->
+  <circle cx="256" cy="308" r="32" fill="url(#lotus_centre)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="256" cy="308" r="16" fill="#a06000" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Petal tips highlights -->
+  <path d="M 252 168 Q 256 158 260 168" fill="none" stroke="rgba(255,200,220,0.6)" stroke-width="3"/>
+</svg>

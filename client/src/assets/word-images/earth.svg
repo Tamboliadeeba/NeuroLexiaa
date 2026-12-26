@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon planet Earth</title>
+  <defs>
+    <radialGradient id="earth_ocean" cx="40%" cy="35%" r="58%">
+      <stop offset="0%" stop-color="#4499ff"/>
+      <stop offset="100%" stop-color="#1133aa"/>
+    </radialGradient>
+    <radialGradient id="earth_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#aaddff80"/>
+      <stop offset="100%" stop-color="#2266ff00"/>
+    </radialGradient>
+  </defs>
+  <!-- Glow -->
+  <circle cx="256" cy="256" r="230" fill="url(#earth_glow)"/>
+  <!-- Ocean base -->
+  <circle cx="256" cy="256" r="185" fill="url(#earth_ocean)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Land masses (green continents) -->
+  <!-- North America-like -->
+  <path d="M 148 170 Q 170 150 200 155 Q 220 160 228 185 Q 235 210 220 240 Q 205 270 185 275 Q 165 280 148 260 Q 128 238 130 210 Q 132 185 148 170 Z"
+    fill="#44aa22" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Europe/Africa-like -->
+  <path d="M 270 148 Q 295 142 315 158 Q 330 175 325 200 Q 320 225 308 235 Q 295 245 280 240 Q 262 235 255 218 Q 248 200 252 178 Q 256 158 270 148 Z"
+    fill="#44aa22" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Africa lower -->
+  <path d="M 278 248 Q 295 244 310 255 Q 325 268 325 295 Q 325 320 315 338 Q 302 355 285 355 Q 268 355 258 342 Q 246 328 248 305 Q 250 280 262 262 Q 270 250 278 248 Z"
+    fill="#44aa22" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Asia-like right -->
+  <path d="M 330 178 Q 355 168 375 180 Q 395 195 392 220 Q 388 245 372 258 Q 355 270 338 265 Q 320 258 315 240 Q 310 218 318 198 Q 322 185 330 178 Z"
+    fill="#44aa22" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Shine on ocean -->
+  <ellipse cx="210" cy="195" rx="48" ry="32" fill="rgba(255,255,255,0.2)" transform="rotate(-18 210 195)"/>
+  <!-- Atmosphere rim -->
+  <circle cx="256" cy="256" r="185" fill="none" stroke="rgba(100,200,255,0.4)" stroke-width="10"/>
+</svg>

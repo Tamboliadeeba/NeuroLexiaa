@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon cat</title>
+  <defs>
+    <radialGradient id="cat_body" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#f5a855"/>
+      <stop offset="100%" stop-color="#e07820"/>
+    </radialGradient>
+    <radialGradient id="cat_belly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde8c8"/>
+      <stop offset="100%" stop-color="#f5c880"/>
+    </radialGradient>
+    <radialGradient id="cat_eye" cx="35%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#a0e040"/>
+      <stop offset="100%" stop-color="#3a8800"/>
+    </radialGradient>
+  </defs>
+  <!-- Body -->
+  <ellipse cx="256" cy="340" rx="115" ry="110" fill="url(#cat_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Belly patch -->
+  <ellipse cx="256" cy="360" rx="60" ry="70" fill="url(#cat_belly)" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="256" cy="210" r="105" fill="url(#cat_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Ears left -->
+  <polygon points="170,145 145,80 210,130" fill="#e07820" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="175,140 158,100 200,128" fill="#f5a8a8"/>
+  <!-- Ears right -->
+  <polygon points="342,145 367,80 302,130" fill="#e07820" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="337,140 354,100 312,128" fill="#f5a8a8"/>
+  <!-- Eyes -->
+  <ellipse cx="220" cy="200" rx="24" ry="26" fill="url(#cat_eye)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <ellipse cx="292" cy="200" rx="24" ry="26" fill="url(#cat_eye)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Pupils -->
+  <ellipse cx="222" cy="202" rx="10" ry="18" fill="#1a1a2e"/>
+  <ellipse cx="294" cy="202" rx="10" ry="18" fill="#1a1a2e"/>
+  <!-- Eye highlights -->
+  <circle cx="216" cy="194" r="5" fill="white"/>
+  <circle cx="288" cy="194" r="5" fill="white"/>
+  <!-- Nose -->
+  <ellipse cx="256" cy="232" rx="10" ry="7" fill="#e05080"/>
+  <!-- Mouth -->
+  <path d="M 246 239 Q 256 250 266 239" fill="none" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Whiskers left -->
+  <line x1="150" y1="228" x2="240" y2="235" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="150" y1="238" x2="240" y2="240" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="150" y1="248" x2="240" y2="245" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Whiskers right -->
+  <line x1="362" y1="228" x2="272" y2="235" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="362" y1="238" x2="272" y2="240" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="362" y1="248" x2="272" y2="245" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Tail -->
+  <path d="M 360 430 Q 440 380 420 300 Q 400 240 440 220" fill="none" stroke="#e07820" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 360 430 Q 440 380 420 300 Q 400 240 440 220" fill="none" stroke="#1a1a2e" stroke-width="3.5" stroke-linecap="round" fill-opacity="0"/>
+  <!-- Stripes on body -->
+  <path d="M 200 330 Q 210 310 220 330" fill="none" stroke="#c06010" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 250 320 Q 260 300 270 320" fill="none" stroke="#c06010" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 300 330 Q 310 310 320 330" fill="none" stroke="#c06010" stroke-width="4" stroke-linecap="round"/>
+  <!-- Feet -->
+  <ellipse cx="200" cy="445" rx="40" ry="22" fill="url(#cat_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <ellipse cx="312" cy="445" rx="40" ry="22" fill="url(#cat_body)" stroke="#1a1a2e" stroke-width="3"/>
+</svg>

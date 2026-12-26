@@ -1,0 +1,71 @@
+/* dyslexia.css — dyslexia-friendly baseline typography rules
+ * These rules apply globally and are layered on top of Tailwind's reset.
+ * They enforce WCAG AAA contrast and generous spacing for all interactive content.
+ */
+
+/* ─── Tailwind directives ────────────────────────────────────────────────── */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base body styles ───────────────────────────────────────────────────── */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 18px;           /* minimum body font size */
+  line-height: 1.8;          /* generous line height */
+  letter-spacing: 0.12em;    /* letter spacing for readability */
+  word-spacing: 0.16em;      /* word spacing */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Headings ───────────────────────────────────────────────────────────── */
+h1 { font-size: 2rem; font-weight: 700; }
+h2 { font-size: 1.5rem; font-weight: 700; }
+h3 { font-size: 1.25rem; font-weight: 600; }
+
+/* ─── Interactive element sizing ─────────────────────────────────────────── */
+button,
+[role="button"],
+a,
+input,
+select,
+textarea {
+  min-height: 48px;           /* minimum touch target height */
+  min-width: 48px;            /* minimum touch target width */
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+/* ─── Focus ring (high-contrast) ─────────────────────────────────────────── */
+:focus-visible {
+  outline: 3px solid var(--color-highlight);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Game labels — larger text ──────────────────────────────────────────── */
+.game-label {
+  font-size: 1.5rem;  /* 24px+ for game UI labels */
+}
+
+/* ─── Surface cards ──────────────────────────────────────────────────────── */
+.surface {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 1.5rem;
+}

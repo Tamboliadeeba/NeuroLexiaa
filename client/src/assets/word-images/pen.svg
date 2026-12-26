@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- pen -->
+  <!-- shadow -->
+  <ellipse cx="60" cy="106" rx="30" ry="5" fill="rgba(0,0,0,0.12)"/>
+  <!-- pen body (diagonal) -->
+  <rect x="28" y="30" width="64" height="18" rx="9" fill="#7b61ff" transform="rotate(30 60 60)"/>
+  <!-- pen clip -->
+  <rect x="56" y="30" width="5" height="30" rx="2" fill="rgba(255,255,255,0.4)" transform="rotate(30 60 60)"/>
+  <!-- tip -->
+  <polygon points="60,88 54,98 66,98" fill="#e8eaf6" transform="rotate(30 60 80)"/>
+  <!-- ink tip -->
+  <polygon points="60,94 57,100 63,100" fill="#333" transform="rotate(30 60 80)"/>
+  <!-- cap ring -->
+  <rect x="26" y="26" width="12" height="18" rx="4" fill="rgba(255,255,255,0.5)" transform="rotate(30 60 60)"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon river</title>
+  <defs>
+    <linearGradient id="river_water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4499ee"/>
+      <stop offset="100%" stop-color="#1155aa"/>
+    </linearGradient>
+    <linearGradient id="river_bank" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60bb30"/>
+      <stop offset="100%" stop-color="#2a6600"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky background -->
+  <rect x="48" y="48" width="416" height="220" rx="20" fill="#ccecff"/>
+  <!-- Mountains in background -->
+  <polygon points="90,260 170,140 250,260" fill="#7799bb" opacity="0.6"/>
+  <polygon points="200,260 300,120 400,260" fill="#6688aa" opacity="0.7"/>
+  <!-- Green banks -->
+  <path d="M 48 268 Q 100 255 180 262 Q 230 268 256 260 Q 282 252 340 258 Q 400 264 464 258 L 464 320 Q 400 310 340 318 Q 280 326 256 318 Q 232 310 180 320 Q 110 330 48 318 Z"
+    fill="url(#river_bank)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- River water -->
+  <path d="M 48 300 Q 100 288 180 298 Q 230 308 256 298 Q 282 288 340 296 Q 400 304 464 298 L 464 380 Q 400 390 340 382 Q 280 374 256 382 Q 232 390 180 382 Q 110 372 48 382 Z"
+    fill="url(#river_water)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- River bottom bank -->
+  <path d="M 48 368 Q 100 358 180 368 Q 230 378 256 368 Q 282 358 340 366 Q 400 374 464 366 L 464 420 L 48 420 Z"
+    fill="url(#river_bank)"/>
+  <!-- River ripples -->
+  <path d="M 100 330 Q 140 322 180 330" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 240 340 Q 280 332 320 340" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 360 330 Q 400 322 440 330" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Small boat -->
+  <path d="M 220 304 L 232 296 L 290 296 L 302 304 Z"
+    fill="#ee4422" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Boat sail -->
+  <path d="M 256 296 L 256 272 L 280 292 Z" fill="white" stroke="#1a1a2e" stroke-width="1.5"/>
+</svg>

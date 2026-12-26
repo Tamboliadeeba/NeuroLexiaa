@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon comet</title>
+  <defs>
+    <radialGradient id="comet_head" cx="40%" cy="35%" r="58%">
+      <stop offset="0%" stop-color="#fffacc"/>
+      <stop offset="50%" stop-color="#ffe040"/>
+      <stop offset="100%" stop-color="#f07800"/>
+    </radialGradient>
+    <linearGradient id="comet_tail" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe88055"/>
+      <stop offset="100%" stop-color="#ffe88000"/>
+    </linearGradient>
+    <linearGradient id="comet_tail2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#88aaff44"/>
+      <stop offset="100%" stop-color="#88aaff00"/>
+    </linearGradient>
+  </defs>
+  <!-- Stars in background -->
+  <circle cx="80" cy="80" r="3" fill="white"/>
+  <circle cx="180" cy="60" r="2" fill="white"/>
+  <circle cx="440" cy="380" r="3" fill="white"/>
+  <circle cx="420" cy="460" r="2.5" fill="white"/>
+  <!-- Tail glow layers -->
+  <path d="M 330 180 Q 200 260 80 460 Q 180 380 256 320 Q 300 270 330 180 Z"
+    fill="url(#comet_tail)"/>
+  <path d="M 320 185 Q 200 240 100 420 Q 180 360 248 314 Q 292 272 320 185 Z"
+    fill="url(#comet_tail2)"/>
+  <!-- Tail sparkle streaks -->
+  <line x1="310" y1="195" x2="160" y2="390" stroke="#ffe040" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="318" y1="198" x2="180" y2="380" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  <!-- Head glow -->
+  <circle cx="338" cy="170" r="60" fill="rgba(255,240,100,0.35)"/>
+  <!-- Comet head -->
+  <circle cx="338" cy="170" r="46" fill="url(#comet_head)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Head surface details -->
+  <circle cx="322" cy="155" r="12" fill="none" stroke="rgba(200,160,0,0.4)" stroke-width="2.5"/>
+  <circle cx="350" cy="172" r="8" fill="none" stroke="rgba(200,160,0,0.3)" stroke-width="2"/>
+  <!-- Head shine -->
+  <ellipse cx="320" cy="150" rx="16" ry="11" fill="rgba(255,255,255,0.55)" transform="rotate(-20 320 150)"/>
+  <!-- Trailing sparkles -->
+  <circle cx="266" cy="244" r="7" fill="white" opacity="0.8"/>
+  <circle cx="220" cy="292" r="5" fill="#ffe040" opacity="0.6"/>
+  <circle cx="185" cy="338" r="4" fill="white" opacity="0.5"/>
+  <circle cx="152" cy="376" r="3.5" fill="#ffe040" opacity="0.4"/>
+</svg>

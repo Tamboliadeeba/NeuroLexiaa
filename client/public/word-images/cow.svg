@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- cow -->
+  <!-- body -->
+  <ellipse cx="60" cy="72" rx="30" ry="24" fill="#f0ede8"/>
+  <!-- spots -->
+  <ellipse cx="52" cy="68" rx="8" ry="7" fill="#333" opacity="0.7"/>
+  <ellipse cx="72" cy="76" rx="6" ry="5" fill="#333" opacity="0.7"/>
+  <!-- head -->
+  <ellipse cx="28" cy="58" rx="18" ry="15" fill="#f0ede8"/>
+  <!-- snout -->
+  <ellipse cx="18" cy="64" rx="9" ry="7" fill="#ffb3c1"/>
+  <circle cx="15" cy="64" r="2.5" fill="#cc4466"/>
+  <circle cx="21" cy="64" r="2.5" fill="#cc4466"/>
+  <!-- eye -->
+  <circle cx="28" cy="52" r="4" fill="#333"/>
+  <circle cx="29" cy="51" r="1.5" fill="white"/>
+  <!-- ear -->
+  <ellipse cx="40" cy="46" rx="6" ry="9" fill="#f0ede8" transform="rotate(20 40 46)"/>
+  <ellipse cx="40" cy="46" rx="3" ry="5" fill="#ffb3c1" transform="rotate(20 40 46)"/>
+  <!-- horn -->
+  <path d="M36 44 Q40 34 44 32" fill="none" stroke="#c8a870" stroke-width="3" stroke-linecap="round"/>
+  <!-- legs -->
+  <rect x="36" y="88" width="10" height="18" rx="5" fill="#d4cfc8"/>
+  <rect x="50" y="90" width="10" height="16" rx="5" fill="#d4cfc8"/>
+  <rect x="60" y="90" width="10" height="16" rx="5" fill="#d4cfc8"/>
+  <rect x="74" y="88" width="10" height="18" rx="5" fill="#d4cfc8"/>
+  <!-- tail -->
+  <path d="M90 70 Q104 66 102 78 Q100 86 94 84" fill="none" stroke="#d4cfc8" stroke-width="3" stroke-linecap="round"/>
+  <!-- hooves -->
+  <rect x="36" y="104" width="10" height="5" rx="2" fill="#5a3e28"/>
+  <rect x="74" y="104" width="10" height="5" rx="2" fill="#5a3e28"/>
+</svg>

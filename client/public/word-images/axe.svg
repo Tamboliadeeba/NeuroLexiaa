@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- axe -->
+  <!-- handle -->
+  <rect x="54" y="28" width="12" height="76" rx="6" fill="#8b5e3c"/>
+  <!-- head -->
+  <path d="M36 24 L72 32 L72 62 L36 58 Z" fill="#9a9a9a"/>
+  <!-- blade edge -->
+  <path d="M36 24 L24 40 L36 58 Z" fill="#c0c0c0"/>
+  <!-- blade shine -->
+  <line x1="36" y1="26" x2="36" y2="56" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <!-- head highlight -->
+  <line x1="42" y1="28" x2="68" y2="34" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+</svg>

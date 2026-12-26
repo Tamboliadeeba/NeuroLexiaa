@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon star</title>
+  <defs>
+    <radialGradient id="star_fill" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffe860"/>
+      <stop offset="100%" stop-color="#f0a000"/>
+    </radialGradient>
+    <radialGradient id="star_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffacc" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffe000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer glow -->
+  <circle cx="256" cy="256" r="230" fill="url(#star_glow)"/>
+  <!-- Star shape -->
+  <polygon points="256,72 298,178 412,178 322,244 356,356 256,288 156,356 190,244 100,178 214,178"
+    fill="url(#star_fill)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Shine on top-left facet -->
+  <polygon points="256,100 270,150 256,145 242,150" fill="rgba(255,255,255,0.5)"/>
+  <!-- Sparkles around -->
+  <g fill="#ffe040" stroke="#1a1a2e" stroke-width="1.5">
+    <polygon points="448,130 454,148 472,148 458,160 463,178 448,167 433,178 438,160 424,148 442,148"/>
+    <polygon points="68,390 72,402 84,402 75,410 78,422 68,414 58,422 61,410 52,402 64,402"/>
+    <polygon points="440,390 444,400 454,400 446,407 449,418 440,411 431,418 434,407 426,400 436,400"/>
+    <polygon points="72,130 76,142 88,142 78,150 82,162 72,154 62,162 66,150 56,142 68,142"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon tar puddle</title>
+  <defs>
+    <radialGradient id="tar_puddle" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#3a3a4a"/>
+      <stop offset="100%" stop-color="#0a0a12"/>
+    </radialGradient>
+    <radialGradient id="tar_shine" cx="30%" cy="28%" r="50%">
+      <stop offset="0%" stop-color="rgba(120,120,180,0.7)"/>
+      <stop offset="60%" stop-color="rgba(60,60,100,0.2)"/>
+      <stop offset="100%" stop-color="rgba(60,60,100,0)"/>
+    </radialGradient>
+  </defs>
+  <!-- Drips from top -->
+  <path d="M 256 130 Q 250 165 256 195" fill="#1a1a28" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 216 158 Q 210 188 216 212" fill="#1a1a28" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 296 148 Q 302 182 296 208" fill="#1a1a28" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Main puddle blob -->
+  <path d="M 130 350 Q 115 300 140 270 Q 160 240 200 230 Q 230 220 256 225 Q 282 220 316 235 Q 355 252 372 280 Q 392 312 380 360 Q 365 395 340 410 Q 300 430 256 432 Q 210 430 175 412 Q 142 390 130 350 Z"
+    fill="url(#tar_puddle)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Shine/iridescent overlay -->
+  <path d="M 130 350 Q 115 300 140 270 Q 160 240 200 230 Q 230 220 256 225 Q 282 220 316 235 Q 355 252 372 280 Q 392 312 380 360 Q 365 395 340 410 Q 300 430 256 432 Q 210 430 175 412 Q 142 390 130 350 Z"
+    fill="url(#tar_shine)"/>
+  <!-- Sticky drip blob top-centre -->
+  <ellipse cx="256" cy="235" rx="18" ry="24" fill="#1a1a28" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Bubbles -->
+  <circle cx="206" cy="320" r="14" fill="none" stroke="#3a3a5a" stroke-width="3"/>
+  <circle cx="290" cy="355" r="10" fill="none" stroke="#3a3a5a" stroke-width="2.5"/>
+  <circle cx="244" cy="378" r="8" fill="none" stroke="#3a3a5a" stroke-width="2"/>
+  <!-- Highlight spot -->
+  <ellipse cx="190" cy="282" rx="22" ry="14" fill="rgba(120,140,200,0.35)" transform="rotate(-20 190 282)"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- gem / diamond -->
+  <!-- shadow -->
+  <ellipse cx="60" cy="106" rx="28" ry="5" fill="rgba(0,0,0,0.12)"/>
+  <!-- main body -->
+  <polygon points="60,14 94,44 78,102 42,102 26,44" fill="#00c2ff" opacity="0.85"/>
+  <!-- facets -->
+  <polygon points="60,14 94,44 60,44" fill="rgba(255,255,255,0.25)"/>
+  <polygon points="60,14 26,44 60,44" fill="rgba(0,0,0,0.1)"/>
+  <polygon points="60,44 78,102 60,74 42,102 60,44" fill="rgba(255,255,255,0.15)"/>
+  <!-- top crown lines -->
+  <line x1="60" y1="14" x2="94" y2="44" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <line x1="60" y1="14" x2="26" y2="44" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <line x1="26" y1="44" x2="94" y2="44" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <!-- girdle to culet -->
+  <line x1="60" y1="44" x2="60" y2="74" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <!-- sparkles -->
+  <circle cx="38" cy="28" r="2" fill="white" opacity="0.8"/>
+  <circle cx="76" cy="24" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="88" cy="52" r="1.5" fill="white" opacity="0.6"/>
+</svg>

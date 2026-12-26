@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon hen</title>
+  <defs>
+    <radialGradient id="hen_body" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e03030"/>
+      <stop offset="100%" stop-color="#901010"/>
+    </radialGradient>
+    <radialGradient id="hen_wing" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#f06060"/>
+      <stop offset="100%" stop-color="#b02020"/>
+    </radialGradient>
+  </defs>
+  <!-- Tail feathers -->
+  <ellipse cx="370" cy="280" rx="60" ry="30" fill="#cc1818" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-30 370 280)"/>
+  <ellipse cx="380" cy="265" rx="55" ry="26" fill="#ee3030" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-50 380 265)"/>
+  <ellipse cx="365" cy="250" rx="50" ry="22" fill="#ff5050" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-70 365 250)"/>
+  <!-- Body -->
+  <ellipse cx="236" cy="330" rx="130" ry="110" fill="url(#hen_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Wing -->
+  <ellipse cx="210" cy="330" rx="80" ry="55" fill="url(#hen_wing)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(10 210 330)"/>
+  <path d="M 155 345 Q 195 380 260 360" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 155 360 Q 195 395 260 375" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- Head -->
+  <circle cx="148" cy="220" r="72" fill="url(#hen_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Comb -->
+  <path d="M 135 152 Q 148 128 162 148 Q 175 124 188 144 Q 202 120 216 140"
+    fill="#ff3344" stroke="#1a1a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Wattle -->
+  <ellipse cx="138" cy="256" rx="18" ry="26" fill="#ff3344" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Beak -->
+  <polygon points="95,225 76,238 95,252" fill="#f0c030" stroke="#1a1a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Eye -->
+  <circle cx="164" cy="208" r="20" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="166" cy="208" r="12" fill="#1a1a2e"/>
+  <circle cx="162" cy="203" r="4" fill="white"/>
+  <!-- Legs -->
+  <line x1="200" y1="435" x2="200" y2="478" stroke="#f0c030" stroke-width="10" stroke-linecap="round"/>
+  <line x1="280" y1="435" x2="280" y2="478" stroke="#f0c030" stroke-width="10" stroke-linecap="round"/>
+  <line x1="200" y1="478" x2="168" y2="478" stroke="#f0c030" stroke-width="8" stroke-linecap="round"/>
+  <line x1="200" y1="478" x2="220" y2="490" stroke="#f0c030" stroke-width="8" stroke-linecap="round"/>
+  <line x1="280" y1="478" x2="248" y2="478" stroke="#f0c030" stroke-width="8" stroke-linecap="round"/>
+  <line x1="280" y1="478" x2="300" y2="490" stroke="#f0c030" stroke-width="8" stroke-linecap="round"/>
+</svg>

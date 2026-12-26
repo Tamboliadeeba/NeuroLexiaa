@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon water droplet</title>
+  <defs>
+    <radialGradient id="water_drop" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#88ddff"/>
+      <stop offset="100%" stop-color="#1166cc"/>
+    </radialGradient>
+    <radialGradient id="water_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#aaeeffaa"/>
+      <stop offset="100%" stop-color="#2288ff00"/>
+    </radialGradient>
+  </defs>
+  <!-- Glow -->
+  <circle cx="256" cy="280" r="200" fill="url(#water_glow)"/>
+  <!-- Drop shadow -->
+  <ellipse cx="260" cy="445" rx="90" ry="18" fill="#1a1a2e" opacity="0.2"/>
+  <!-- Water drop shape -->
+  <path d="M 256 90 Q 318 170 350 240 Q 380 310 370 360 Q 355 420 295 440 Q 256 455 217 440 Q 157 420 142 360 Q 132 310 162 240 Q 194 170 256 90 Z"
+    fill="url(#water_drop)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Inner shine -->
+  <path d="M 256 130 Q 280 180 292 232 Q 272 208 256 190 Q 240 208 220 232 Q 232 180 256 130 Z"
+    fill="rgba(255,255,255,0.45)"/>
+  <!-- Highlight oval -->
+  <ellipse cx="224" cy="260" rx="28" ry="46" fill="rgba(255,255,255,0.3)" transform="rotate(-15 224 260)"/>
+  <!-- Ripple at bottom -->
+  <ellipse cx="256" cy="442" rx="60" ry="12" fill="none" stroke="rgba(100,180,255,0.5)" stroke-width="3"/>
+  <ellipse cx="256" cy="448" rx="88" ry="14" fill="none" stroke="rgba(100,180,255,0.3)" stroke-width="2"/>
+  <!-- Small droplets -->
+  <ellipse cx="165" cy="350" rx="12" ry="16" fill="#66aaee" stroke="#1a1a2e" stroke-width="2" transform="rotate(15 165 350)"/>
+  <ellipse cx="347" cy="340" rx="10" ry="14" fill="#66aaee" stroke="#1a1a2e" stroke-width="2" transform="rotate(-15 347 340)"/>
+</svg>

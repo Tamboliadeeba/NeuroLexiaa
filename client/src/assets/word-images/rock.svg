@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon rock</title>
+  <defs>
+    <radialGradient id="rock_body" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#a0a0b0"/>
+      <stop offset="100%" stop-color="#505060"/>
+    </radialGradient>
+    <radialGradient id="rock_shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#606070"/>
+      <stop offset="100%" stop-color="#303040"/>
+    </radialGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="262" cy="430" rx="148" ry="30" fill="#1a1a2e" opacity="0.25"/>
+  <!-- Main rock -->
+  <path d="M 118 380 Q 100 320 130 270 Q 155 225 200 210 Q 240 195 280 200 Q 330 205 362 235 Q 400 270 405 325 Q 410 375 390 410 Q 368 440 330 450 Q 290 460 250 455 Q 195 448 155 420 Q 130 405 118 380 Z"
+    fill="url(#rock_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Rock face detail - darker areas -->
+  <path d="M 118 380 Q 125 340 148 320 Q 170 310 175 330 Q 180 355 160 370 Q 140 385 118 380 Z"
+    fill="url(#rock_shadow)" opacity="0.4"/>
+  <path d="M 380 390 Q 400 370 405 325 Q 395 350 375 375 Z"
+    fill="url(#rock_shadow)" opacity="0.3"/>
+  <!-- Highlight -->
+  <path d="M 175 220 Q 220 215 265 220 Q 240 240 200 238 Q 180 236 175 220 Z"
+    fill="rgba(255,255,255,0.3)"/>
+  <!-- Mossy spots -->
+  <circle cx="230" cy="350" r="24" fill="#4a7a28" opacity="0.4"/>
+  <circle cx="300" cy="390" r="18" fill="#4a7a28" opacity="0.35"/>
+  <circle cx="175" cy="375" r="16" fill="#4a7a28" opacity="0.3"/>
+  <!-- Cracks -->
+  <path d="M 260 240 L 248 280 L 262 300" fill="none" stroke="rgba(80,80,96,0.5)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 310 290 L 325 330" fill="none" stroke="rgba(80,80,96,0.4)" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon water faucet tap</title>
+  <defs>
+    <linearGradient id="tap_metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c0c0c8"/>
+      <stop offset="50%" stop-color="#f0f0f8"/>
+      <stop offset="100%" stop-color="#8888a0"/>
+    </linearGradient>
+    <radialGradient id="tap_drop" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#88ccff"/>
+      <stop offset="100%" stop-color="#2266cc"/>
+    </radialGradient>
+  </defs>
+  <!-- Wall pipe top -->
+  <rect x="200" y="68" width="112" height="52" rx="22" fill="url(#tap_metal)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Pipe connector -->
+  <rect x="234" y="116" width="44" height="60" rx="10" fill="url(#tap_metal)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Tap body elbow -->
+  <rect x="168" y="148" width="176" height="52" rx="22" fill="url(#tap_metal)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Spout -->
+  <rect x="168" y="168" width="52" height="95" rx="22" fill="url(#tap_metal)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Spout tip -->
+  <rect x="168" y="255" width="52" height="22" rx="11" fill="#909098" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Valve handle (cross shape) -->
+  <rect x="296" y="148" width="68" height="22" rx="10" fill="url(#tap_metal)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <rect x="320" y="130" width="22" height="60" rx="10" fill="url(#tap_metal)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Handle centre -->
+  <circle cx="331" cy="160" r="14" fill="#8888a0" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Tap shine -->
+  <path d="M 178 155 L 178 235" stroke="rgba(255,255,255,0.4)" stroke-width="10" stroke-linecap="round"/>
+  <!-- Water drops -->
+  <path d="M 194 280 Q 194 320 184 340 Q 175 360 185 378 Q 195 396 194 412"
+    fill="url(#tap_drop)" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="189" cy="418" rx="14" ry="18" fill="url(#tap_drop)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <ellipse cx="194" cy="328" rx="9" ry="14" fill="url(#tap_drop)" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Drip splatter at bottom -->
+  <ellipse cx="200" cy="440" rx="28" ry="10" fill="rgba(100,180,255,0.4)" stroke="#1a1a2e" stroke-width="1.5"/>
+</svg>

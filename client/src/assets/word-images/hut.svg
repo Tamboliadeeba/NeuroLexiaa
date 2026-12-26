@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- hut -->
+  <!-- shadow -->
+  <ellipse cx="60" cy="106" rx="36" ry="6" fill="rgba(0,0,0,0.15)"/>
+  <!-- walls -->
+  <rect x="24" y="66" width="72" height="38" rx="4" fill="#c8a870"/>
+  <!-- thatched roof -->
+  <polygon points="14,70 60,26 106,70" fill="#8b6914"/>
+  <!-- thatch texture -->
+  <polygon points="14,70 60,30 70,70" fill="#7a5a10" opacity="0.3"/>
+  <polygon points="50,70 60,26 106,70" fill="rgba(255,255,255,0.06)"/>
+  <!-- roof ridge -->
+  <line x1="60" y1="26" x2="60" y2="70" stroke="#6b4a0a" stroke-width="3" opacity="0.4"/>
+  <!-- door -->
+  <rect x="48" y="80" width="24" height="24" rx="10" fill="#7a5435"/>
+  <!-- door knob -->
+  <circle cx="68" cy="92" r="2.5" fill="#ffd700"/>
+  <!-- window -->
+  <rect x="30" y="74" width="14" height="12" rx="2" fill="#87ceeb" opacity="0.7"/>
+  <line x1="37" y1="74" x2="37" y2="86" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <line x1="30" y1="80" x2="44" y2="80" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+</svg>

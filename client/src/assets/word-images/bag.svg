@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- bag / school bag -->
+  <!-- strap -->
+  <path d="M44 44 Q44 34 60 34 Q76 34 76 44" fill="none" stroke="#7b61ff" stroke-width="6" stroke-linecap="round"/>
+  <!-- body -->
+  <rect x="30" y="44" width="60" height="52" rx="10" fill="#00c2ff" opacity="0.9"/>
+  <!-- pocket -->
+  <rect x="40" y="64" width="40" height="22" rx="6" fill="rgba(255,255,255,0.25)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <!-- zip line -->
+  <line x1="30" y1="57" x2="90" y2="57" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <!-- zip pull -->
+  <circle cx="60" cy="57" r="3.5" fill="#ffd700"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon glowing light bulb</title>
+  <defs>
+    <radialGradient id="light_bulb" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#fffacc"/>
+      <stop offset="70%" stop-color="#ffe040"/>
+      <stop offset="100%" stop-color="#f0a000"/>
+    </radialGradient>
+    <radialGradient id="light_glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#fffacc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffe000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer glow rays -->
+  <g stroke="#ffe880" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <line x1="256" y1="50" x2="256" y2="80"/>
+    <line x1="350" y1="80" x2="330" y2="105"/>
+    <line x1="385" y1="170" x2="358" y2="178"/>
+    <line x1="162" y1="80" x2="182" y2="105"/>
+    <line x1="127" y1="170" x2="154" y2="178"/>
+  </g>
+  <!-- Glow circle -->
+  <circle cx="256" cy="220" r="185" fill="url(#light_glow)"/>
+  <!-- Bulb glass -->
+  <path d="M 178 230 Q 168 175 195 145 Q 218 115 256 110 Q 294 115 317 145 Q 344 175 334 230 Q 325 270 310 290 Q 295 310 290 325 L 222 325 Q 217 310 202 290 Q 187 270 178 230 Z"
+    fill="url(#light_bulb)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Filament inside -->
+  <path d="M 230 200 Q 240 180 256 185 Q 272 180 282 200 Q 272 218 256 215 Q 240 218 230 200 Z"
+    fill="none" stroke="#c07000" stroke-width="3" stroke-linecap="round"/>
+  <!-- Base collar bands -->
+  <rect x="222" y="325" width="68" height="22" rx="6" fill="#c0b060" stroke="#1a1a2e" stroke-width="2.5"/>
+  <rect x="218" y="345" width="76" height="22" rx="6" fill="#a09040" stroke="#1a1a2e" stroke-width="2.5"/>
+  <rect x="214" y="365" width="84" height="22" rx="6" fill="#888030" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Screw base -->
+  <path d="M 214 368 Q 256 380 298 368" fill="none" stroke="rgba(80,60,0,0.3)" stroke-width="4"/>
+  <path d="M 212 380 Q 256 392 300 380" fill="none" stroke="rgba(80,60,0,0.3)" stroke-width="4"/>
+  <path d="M 214 388 Q 256 398 298 388" fill="none" stroke="rgba(80,60,0,0.25)" stroke-width="3"/>
+  <!-- Base tip -->
+  <rect x="240" y="387" width="32" height="28" rx="10" fill="#888030" stroke="#1a1a2e" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,1080 @@
+/* globals.css — CSS custom properties for NeuroLexia space palette & themes */
+
+/* ─── Font face declarations ─────────────────────────────────────────────── */
+/*
+ * All font files live in client/public/fonts/ and are served at /fonts/...
+ * Sources and licenses:
+ *   OpenDyslexic          — @fontsource/opendyslexic v5.3.0    (SIL OFL 1.1)
+ *   Atkinson Hyperlegible — @fontsource/atkinson-hyperlegible  (OFL 1.1)
+ *   Noto Sans Devanagari  — @fontsource/noto-sans-devanagari   (SIL OFL 1.1)
+ */
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('/fonts/OpenDyslexic-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('/fonts/OpenDyslexic-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('/fonts/AtkinsonHyperlegible-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  src: url('/fonts/AtkinsonHyperlegible-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  src: url('/fonts/NotoSansDevanagari-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  src: url('/fonts/NotoSansDevanagari-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─── Semantic constants — NEVER overridden by any theme ─────────────────── */
+/* These are defined here so planet themes (e.g. mars rust-red) can never     */
+/* accidentally make correct/wrong states ambiguous.                           */
+:root {
+  --semantic-success: #69db7c;   /* always green — correct answer */
+  --semantic-error:   #ff6b6b;   /* always red   — wrong answer   */
+}
+
+/* ─── Default theme (galaxy / space purple) ─────────────────────────────── */
+:root {
+  --color-bg: #05071a;
+  --color-surface: #0d1035;
+  --color-accent: #7b61ff;
+  --color-accent-2: #a78bfa;
+  --color-highlight: #ffd700;
+  --color-text: #e8eaf6;
+  --color-muted: #8b8fb3;
+  --color-error: var(--semantic-error);
+  --color-success: var(--semantic-success);
+  --color-border: #1e2155;
+
+  /* Theme-level tokens (used by game panels, cards, tiles) */
+  --theme-accent:   #7b61ff;
+  --theme-accent-2: #a78bfa;
+  --card-bg:        linear-gradient(135deg, #0d1035 0%, #1a1650 100%);
+  --card-border:    rgba(123,97,255,0.35);
+  --panel-bg:       rgba(13,16,53,0.7);
+  --tile-bg:        rgba(30,33,85,0.85);
+  --glow:           rgba(123,97,255,0.4);
+  --nebula:         rgba(123,97,255,0.08);
+  --burst-color:    #ffd700;
+
+  /* ── Game-scale design tokens ────────────────────────────────────────────
+     Single source of truth for every interactive game element.
+     Components read these via var() or the JS helper getComputedStyle.
+     Override at a smaller breakpoint to scale down proportionally.         */
+
+  /* Letter tiles, bubbles, answer asteroids */
+  --game-tile:  clamp(88px, 11vw, 140px);
+  /* Word Orbit tiles — smaller (3-letter words, 3-5 tiles fit on ring) */
+  --orbit-tile: clamp(64px, 8vw, 96px);
+  /* Arrow buttons, operation buttons, mic, replay, check */
+  --game-btn:   clamp(72px,  8vw, 104px);
+  /* Slot labels, hint text, top-bar sub-labels */
+  --game-label: clamp(28px,  3vw,  40px);
+  /* Main numbers, big letters, sentence words */
+  --game-hero:  clamp(72px,  9vw, 140px);
+  /* Gap between interactive elements */
+  --game-gap:   clamp(20px,  3vw,  40px);
+  /* Guide character height */
+  --game-guide: clamp(140px, 18vw, 220px);
+  /* Back/nav icon touch area */
+  --game-nav:   clamp(56px,   6vw,  72px);
+
+  /* Planet gradients used on the galaxy map */
+  --planet-mercury: radial-gradient(circle at 35% 35%, #c4a882, #7a6347);
+  --planet-venus: radial-gradient(circle at 35% 35%, #e8d5a3, #b8860b);
+  --planet-mars: radial-gradient(circle at 35% 35%, #e05c3a, #8b2500);
+  --planet-saturn: radial-gradient(circle at 35% 35%, #e4d5a0, #a08030);
+  --planet-jupiter: radial-gradient(circle at 35% 35%, #c8a870, #7b5e2a);
+  --planet-neptune: radial-gradient(circle at 35% 35%, #3f67c8, #1a2a6c);
+}
+
+/* ─── Mercury theme (unlock at 10 pts) ───────────────────────────────────── */
+/* Contrast: text #f0ede8 on bg #0e0c0a = ~18:1 — passes WCAG AAA */
+.theme-mercury {
+  --color-bg:       #0e0c0a;
+  --color-surface:  #1c1a18;
+  --color-accent:   #b8a090;
+  --color-accent-2: #c8b4a0;
+  --color-highlight:#e8d0b0;
+  --color-text:     #f0ede8;
+  --color-muted:    #9a9090;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #302e2c;
+  --theme-accent:   #b8a090;
+  --theme-accent-2: #c8b4a0;
+  --card-bg:        linear-gradient(135deg, #1c1a18 0%, #2e2a26 100%);
+  --card-border:    rgba(184,160,144,0.35);
+  --panel-bg:       rgba(28,26,24,0.75);
+  --tile-bg:        rgba(46,42,38,0.9);
+  --glow:           rgba(184,160,144,0.35);
+  --nebula:         rgba(184,160,144,0.07);
+  --burst-color:    #e8d0b0;
+}
+.theme-mercury .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #1c1a18 0%, #0e0c0a 60%, #000000 100%);
+}
+.theme-mercury .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(184,160,144,0.16) 0%, transparent 70%);
+}
+.theme-mercury .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(148,126,110,0.12) 0%, transparent 70%);
+}
+.theme-mercury .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(200,180,160,0.10) 0%, transparent 70%);
+}
+
+/* ─── Venus theme (unlock at 30 pts) ─────────────────────────────────────── */
+/* Contrast: text #fdf4e0 on bg #130d02 = ~17.8:1 — passes WCAG AAA */
+.theme-venus {
+  --color-bg:       #130d02;
+  --color-surface:  #221a06;
+  --color-accent:   #e8a820;
+  --color-accent-2: #f0c050;
+  --color-highlight:#ffe080;
+  --color-text:     #fdf4e0;
+  --color-muted:    #a08840;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #3a2e08;
+  --theme-accent:   #e8a820;
+  --theme-accent-2: #f0c050;
+  --card-bg:        linear-gradient(135deg, #221a06 0%, #3a2e08 100%);
+  --card-border:    rgba(232,168,32,0.35);
+  --panel-bg:       rgba(34,26,6,0.75);
+  --tile-bg:        rgba(58,46,8,0.9);
+  --glow:           rgba(232,168,32,0.4);
+  --nebula:         rgba(232,168,32,0.08);
+  --burst-color:    #ffe080;
+}
+.theme-venus .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #221a06 0%, #130d02 60%, #000000 100%);
+}
+.theme-venus .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(232,168,32,0.20) 0%, transparent 70%);
+}
+.theme-venus .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(200,140,20,0.14) 0%, transparent 70%);
+}
+.theme-venus .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(240,192,80,0.12) 0%, transparent 70%);
+}
+
+/* ─── Earth theme (unlock at 40 pts) ─────────────────────────────────────── */
+/* Contrast: text #e8f4ec on bg #040f08 = ~17.2:1 — passes WCAG AAA */
+.theme-earth {
+  --color-bg:       #040f08;
+  --color-surface:  #0c1e12;
+  --color-accent:   #2d9e5a;
+  --color-accent-2: #4ab870;
+  --color-highlight:#7ae8a0;
+  --color-text:     #e8f4ec;
+  --color-muted:    #5a8870;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #143022;
+  --theme-accent:   #2d9e5a;
+  --theme-accent-2: #4ab870;
+  --card-bg:        linear-gradient(135deg, #0c1e12 0%, #143022 100%);
+  --card-border:    rgba(45,158,90,0.35);
+  --panel-bg:       rgba(12,30,18,0.75);
+  --tile-bg:        rgba(20,48,34,0.9);
+  --glow:           rgba(45,158,90,0.38);
+  --nebula:         rgba(45,158,90,0.08);
+  --burst-color:    #7ae8a0;
+}
+.theme-earth .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #0c1e12 0%, #040f08 60%, #000000 100%);
+}
+.theme-earth .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(45,158,90,0.22) 0%, transparent 70%);
+}
+.theme-earth .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(30,120,70,0.16) 0%, transparent 70%);
+}
+.theme-earth .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(74,184,112,0.14) 0%, transparent 70%);
+}
+
+/* ─── Mars theme (unlock at 60 pts) ──────────────────────────────────────── */
+/* Use dark rust-orange (#8a2000) so it never clashes with --semantic-error   */
+/* Contrast: text #fae8e0 on bg #130500 = ~18.5:1 — passes WCAG AAA          */
+.theme-mars {
+  --color-bg:       #130500;
+  --color-surface:  #240c02;
+  --color-accent:   #c04020;
+  --color-accent-2: #e06030;
+  --color-highlight:#f8b080;
+  --color-text:     #fae8e0;
+  --color-muted:    #9a6050;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #3a1a08;
+  --theme-accent:   #c04020;
+  --theme-accent-2: #e06030;
+  --card-bg:        linear-gradient(135deg, #240c02 0%, #3a1a08 100%);
+  --card-border:    rgba(192,64,32,0.35);
+  --panel-bg:       rgba(36,12,2,0.78);
+  --tile-bg:        rgba(58,26,8,0.9);
+  --glow:           rgba(192,64,32,0.38);
+  --nebula:         rgba(192,64,32,0.07);
+  --burst-color:    #f8b080;
+}
+.theme-mars .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #240c02 0%, #130500 60%, #000000 100%);
+}
+.theme-mars .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(192,64,32,0.22) 0%, transparent 70%);
+}
+.theme-mars .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(160,48,20,0.16) 0%, transparent 70%);
+}
+.theme-mars .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(224,96,48,0.12) 0%, transparent 70%);
+}
+
+/* ─── Jupiter theme (unlock at 80 pts) ───────────────────────────────────── */
+/* Contrast: text #fdf0e0 on bg #120e04 = ~18.4:1 — passes WCAG AAA          */
+.theme-jupiter {
+  --color-bg:       #120e04;
+  --color-surface:  #1e1808;
+  --color-accent:   #c8842a;
+  --color-accent-2: #e0a848;
+  --color-highlight:#f4cc80;
+  --color-text:     #fdf0e0;
+  --color-muted:    #9a7840;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #342808;
+  --theme-accent:   #c8842a;
+  --theme-accent-2: #e0a848;
+  --card-bg:        linear-gradient(135deg, #1e1808 0%, #342808 100%);
+  --card-border:    rgba(200,132,42,0.35);
+  --panel-bg:       rgba(30,24,8,0.75);
+  --tile-bg:        rgba(52,40,8,0.9);
+  --glow:           rgba(200,132,42,0.4);
+  --nebula:         rgba(200,132,42,0.08);
+  --burst-color:    #f4cc80;
+}
+.theme-jupiter .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #1e1808 0%, #120e04 60%, #000000 100%);
+}
+.theme-jupiter .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(200,132,42,0.20) 0%, transparent 70%);
+}
+.theme-jupiter .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(164,100,28,0.14) 0%, transparent 70%);
+}
+.theme-jupiter .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(224,168,72,0.12) 0%, transparent 70%);
+}
+
+/* ─── Saturn theme (unlock at 100 pts) ───────────────────────────────────── */
+/* Contrast: text #fdf8e8 on bg #110e02 = ~18.6:1 — passes WCAG AAA          */
+.theme-saturn {
+  --color-bg:       #110e02;
+  --color-surface:  #1e1a06;
+  --color-accent:   #c8a838;
+  --color-accent-2: #e0c060;
+  --color-highlight:#f8e090;
+  --color-text:     #fdf8e8;
+  --color-muted:    #9a8c50;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #322c06;
+  --theme-accent:   #c8a838;
+  --theme-accent-2: #e0c060;
+  --card-bg:        linear-gradient(135deg, #1e1a06 0%, #322c06 100%);
+  --card-border:    rgba(200,168,56,0.35);
+  --panel-bg:       rgba(30,26,6,0.75);
+  --tile-bg:        rgba(50,44,6,0.9);
+  --glow:           rgba(200,168,56,0.4);
+  --nebula:         rgba(200,168,56,0.08);
+  --burst-color:    #f8e090;
+}
+.theme-saturn .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #1e1a06 0%, #110e02 60%, #000000 100%);
+}
+.theme-saturn .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(200,168,56,0.20) 0%, transparent 70%);
+}
+.theme-saturn .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(160,136,40,0.14) 0%, transparent 70%);
+}
+.theme-saturn .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(224,192,96,0.12) 0%, transparent 70%);
+}
+
+/* ─── Uranus theme (unlock at 120 pts) ───────────────────────────────────── */
+/* Contrast: text #e4f8fc on bg #020d10 = ~17.4:1 — passes WCAG AAA          */
+.theme-uranus {
+  --color-bg:       #020d10;
+  --color-surface:  #061a20;
+  --color-accent:   #48c8d8;
+  --color-accent-2: #70e0ec;
+  --color-highlight:#a0f0f8;
+  --color-text:     #e4f8fc;
+  --color-muted:    #5a9aa0;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #0e2e36;
+  --theme-accent:   #48c8d8;
+  --theme-accent-2: #70e0ec;
+  --card-bg:        linear-gradient(135deg, #061a20 0%, #0e2e36 100%);
+  --card-border:    rgba(72,200,216,0.35);
+  --panel-bg:       rgba(6,26,32,0.75);
+  --tile-bg:        rgba(14,46,54,0.9);
+  --glow:           rgba(72,200,216,0.38);
+  --nebula:         rgba(72,200,216,0.08);
+  --burst-color:    #a0f0f8;
+}
+.theme-uranus .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #061a20 0%, #020d10 60%, #000000 100%);
+}
+.theme-uranus .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(72,200,216,0.22) 0%, transparent 70%);
+}
+.theme-uranus .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(48,160,176,0.16) 0%, transparent 70%);
+}
+.theme-uranus .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(112,224,236,0.14) 0%, transparent 70%);
+}
+
+/* ─── Neptune theme (unlock at 140 pts) ──────────────────────────────────── */
+/* Contrast: text #dde8ff on bg #02040f = ~17.1:1 — passes WCAG AAA          */
+.theme-neptune {
+  --color-bg:       #02040f;
+  --color-surface:  #060c24;
+  --color-accent:   #3858d8;
+  --color-accent-2: #5878f0;
+  --color-highlight:#88a0ff;
+  --color-text:     #dde8ff;
+  --color-muted:    #5870b0;
+  --color-error:    var(--semantic-error);
+  --color-success:  var(--semantic-success);
+  --color-border:   #101840;
+  --theme-accent:   #3858d8;
+  --theme-accent-2: #5878f0;
+  --card-bg:        linear-gradient(135deg, #060c24 0%, #101840 100%);
+  --card-border:    rgba(56,88,216,0.4);
+  --panel-bg:       rgba(6,12,36,0.78);
+  --tile-bg:        rgba(16,24,64,0.9);
+  --glow:           rgba(56,88,216,0.42);
+  --nebula:         rgba(56,88,216,0.09);
+  --burst-color:    #88a0ff;
+}
+.theme-neptune .nl-star-bg {
+  background: radial-gradient(ellipse at 50% 0%, #060c24 0%, #02040f 60%, #000000 100%);
+}
+.theme-neptune .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(56,88,216,0.24) 0%, transparent 70%);
+}
+.theme-neptune .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(40,64,192,0.18) 0%, transparent 70%);
+}
+.theme-neptune .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(88,120,240,0.14) 0%, transparent 70%);
+}
+
+/* ─── Aurora theme (unlock at 80 pts) ────────────────────────────────────── */
+/* Contrast: text #d8fdf8 on bg #030d18 = ~17.5:1 — passes WCAG AAA */
+.theme-aurora {
+  --color-bg: #030d18;
+  --color-surface: #061a2e;
+  --color-accent: #00e5b0;
+  --color-accent-2: #40f8c8;
+  --color-highlight: #a0f0e8;
+  --color-text: #d8fdf8;
+  --color-muted: #6aa8a0;
+  --color-error: var(--semantic-error);
+  --color-success: var(--semantic-success);
+  --color-border: #0a3040;
+  --theme-accent:   #00e5b0;
+  --theme-accent-2: #40f8c8;
+  --card-bg:        linear-gradient(135deg, #061a2e 0%, #0a3040 100%);
+  --card-border:    rgba(0,229,176,0.35);
+  --panel-bg:       rgba(6,26,46,0.75);
+  --tile-bg:        rgba(10,48,64,0.9);
+  --glow:           rgba(0,229,176,0.38);
+  --nebula:         rgba(0,229,176,0.08);
+  --burst-color:    #a0f0e8;
+}
+/* Aurora background layer — teal + green aurora ribbons */
+.theme-aurora .nl-star-bg {
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    #061a2e 0%,
+    #030d18 55%,
+    #000000 100%
+  );
+}
+.theme-aurora .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(0,229,176,0.20) 0%, transparent 70%);
+}
+.theme-aurora .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(0,180,140,0.16) 0%, transparent 70%);
+}
+.theme-aurora .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(0,255,140,0.14) 0%, transparent 70%);
+}
+
+/* ─── Void theme (unlock at 150 pts) ─────────────────────────────────────── */
+/* Contrast: text #f0e8ff on bg #000000 = ~18.6:1 — passes WCAG AAA */
+.theme-void {
+  --color-bg: #000000;
+  --color-surface: #0a0a14;
+  --color-accent: #cc44ff;
+  --color-accent-2: #e070ff;
+  --color-highlight: #ff88ff;
+  --color-text: #f0e8ff;
+  --color-muted: #8866aa;
+  --color-error: var(--semantic-error);
+  --color-success: var(--semantic-success);
+  --color-border: #1a0a28;
+  --theme-accent:   #cc44ff;
+  --theme-accent-2: #e070ff;
+  --card-bg:        linear-gradient(135deg, #0a0a14 0%, #1a0a28 100%);
+  --card-border:    rgba(204,68,255,0.35);
+  --panel-bg:       rgba(10,10,20,0.78);
+  --tile-bg:        rgba(26,10,40,0.9);
+  --glow:           rgba(204,68,255,0.4);
+  --nebula:         rgba(204,68,255,0.08);
+  --burst-color:    #e070ff;
+}
+/* Void background layer — near-black with violet and magenta nebula */
+.theme-void .nl-star-bg {
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    #0a0a14 0%,
+    #000000 55%,
+    #000000 100%
+  );
+}
+.theme-void .nl-nebula__blob--purple {
+  background: radial-gradient(circle, rgba(204,68,255,0.24) 0%, transparent 70%);
+}
+.theme-void .nl-nebula__blob--blue {
+  background: radial-gradient(circle, rgba(160,0,200,0.18) 0%, transparent 70%);
+}
+.theme-void .nl-nebula__blob--teal {
+  background: radial-gradient(circle, rgba(255,0,180,0.14) 0%, transparent 70%);
+}
+
+/* ─── Font theme classes (applied on <body>) ──────────────────────────────── */
+.font-opendyslexic {
+  /* OpenDyslexic first; fall back to Atkinson then generic sans */
+  font-family: 'OpenDyslexic', 'Atkinson Hyperlegible', sans-serif;
+}
+.font-atkinson {
+  /* Atkinson first; fall back to system UI then generic sans */
+  font-family: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
+}
+.font-default {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* Devanagari text always uses Noto Sans Devanagari regardless of font theme.
+   line-height ≥ 1.8 prevents matra clipping. */
+:lang(hi),
+.devanagari {
+  font-family: 'Noto Sans Devanagari', 'Noto Sans', sans-serif;
+  line-height: 1.8;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* KEYFRAMES                                                                    */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Star twinkle ── */
+@keyframes nl-twinkle {
+  0%, 100% { opacity: var(--star-opacity, 0.7); }
+  50%       { opacity: calc(var(--star-opacity, 0.7) * 0.25); }
+}
+
+/* ── Star drift ── */
+@keyframes nl-drift {
+  0%   { transform: translate(0, 0); }
+  33%  { transform: translate(var(--drift-x, 0), 0); }
+  66%  { transform: translate(var(--drift-x, 0), var(--drift-y, 0)); }
+  100% { transform: translate(0, 0); }
+}
+
+/* ── Shooting star ── */
+@keyframes nl-shoot {
+  0%   { transform: rotate(215deg) translateX(0);   opacity: 0; }
+  5%   { opacity: 0.85; }
+  80%  { opacity: 0.55; }
+  100% { transform: rotate(215deg) translateX(140vw); opacity: 0; }
+}
+
+/* ── Planet surface scrolling (horizontal band shift = rotation illusion) ── */
+@keyframes nl-spin-bands {
+  from { background-position: 0% 50%; }
+  to   { background-position: 200% 50%; }
+}
+
+/* ── Planet bob/float ── */
+@keyframes nl-planet-bob {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+/* ── Saturn wobble (tilts ring axis) ── */
+@keyframes nl-saturn-wobble {
+  0%   { transform: rotate(-20deg) rotateX(0deg); }
+  25%  { transform: rotate(-16deg) rotateX(4deg); }
+  50%  { transform: rotate(-20deg) rotateX(0deg); }
+  75%  { transform: rotate(-24deg) rotateX(-4deg); }
+  100% { transform: rotate(-20deg) rotateX(0deg); }
+}
+
+/* ── Moon orbit (full 360 around parent) ── */
+@keyframes nl-orbit {
+  from { transform: rotate(0deg)   translateX(var(--orbit-r, 52px)) rotate(0deg); }
+  to   { transform: rotate(360deg) translateX(var(--orbit-r, 52px)) rotate(-360deg); }
+}
+
+/* ── Galaxy map planet orbit (used inline via animationName) ── */
+@keyframes nl-map-orbit {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ── Nebula glow drift ── */
+@keyframes nl-nebula-drift {
+  0%   { transform: translate(0, 0);       opacity: 0.12; }
+  33%  { transform: translate(30px, -20px); opacity: 0.18; }
+  66%  { transform: translate(-20px, 15px); opacity: 0.10; }
+  100% { transform: translate(0, 0);        opacity: 0.12; }
+}
+
+/* ── GlowButton shimmer sweep ── */
+@keyframes nl-shimmer {
+  0%   { transform: translateX(-150%) skewX(-20deg); opacity: 0; }
+  40%  { opacity: 1; }
+  100% { transform: translateX(250%)  skewX(-20deg); opacity: 0; }
+}
+
+/* ── Glow button shimmer on hover ── */
+@keyframes nl-btn-shimmer {
+  from { transform: translateX(-100%) skewX(-15deg); }
+  to   { transform: translateX(200%)  skewX(-15deg); }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* STAR BACKGROUND                                                              */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+.nl-star-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 0%, #0d1035 0%, #05071a 55%, #000000 100%);
+}
+
+/* ── Nebula layer ── */
+.nl-nebula {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.nl-nebula__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  will-change: transform, opacity;
+}
+.nl-nebula__blob--purple {
+  width: 500px; height: 500px;
+  top: -10%; left: 10%;
+  background: radial-gradient(circle, rgba(123,97,255,0.22) 0%, transparent 70%);
+  animation: nl-nebula-drift 55s ease-in-out infinite;
+}
+.nl-nebula__blob--blue {
+  width: 400px; height: 400px;
+  top: 30%; right: -5%;
+  background: radial-gradient(circle, rgba(63,103,200,0.18) 0%, transparent 70%);
+  animation: nl-nebula-drift 48s ease-in-out infinite reverse;
+  animation-delay: -18s;
+}
+.nl-nebula__blob--teal {
+  width: 300px; height: 300px;
+  bottom: 15%; left: 30%;
+  background: radial-gradient(circle, rgba(0,180,160,0.12) 0%, transparent 70%);
+  animation: nl-nebula-drift 62s ease-in-out infinite;
+  animation-delay: -30s;
+}
+
+/* ── Star SVG layer ── */
+.nl-star-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.nl-star {
+  animation:
+    nl-twinkle linear infinite,
+    nl-drift    linear infinite alternate;
+  will-change: opacity, transform;
+}
+.nl-star--large  { animation-timing-function: ease-in-out, ease-in-out; }
+.nl-star--medium { animation-timing-function: ease-in-out, linear; }
+.nl-star--small  { animation-timing-function: linear, linear; }
+
+/* ── Shooting star ── */
+.nl-shooting-star {
+  position: absolute;
+  width: 130px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.95) 60%, transparent);
+  border-radius: 9999px;
+  animation: nl-shoot 1.2s ease-out forwards;
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* PLANETS                                                                       */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+.nl-planet {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* Clipping wrapper — ensures the scrolling texture stays inside a circle */
+.nl-planet__clip {
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Texture strip: wide enough to scroll full width */
+.nl-planet__surface {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  will-change: background-position;
+  background-size: 300% 100%;
+}
+
+/* Terminator / inner shadow overlay — gives 3-D sphere look */
+.nl-planet__terminator {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 72% 38%,
+    transparent 28%,
+    rgba(0,0,12,0.45) 58%,
+    rgba(0,0,12,0.80) 100%
+  );
+  pointer-events: none;
+}
+
+/* ── Saturn ── */
+.nl-planet--saturn {
+  width: 230px; height: 230px;
+  bottom: -75px; left: -65px;
+  animation: nl-planet-bob 9s ease-in-out infinite;
+  will-change: transform;
+}
+.nl-planet__clip--saturn {
+  width: 130px; height: 130px;
+  position: absolute;
+  top: 50px; left: 50px;
+}
+.nl-planet__surface--saturn {
+  background: linear-gradient(to right,
+    #7a6040, #c4a86a, #e8d5a0, #d4b870, #b89050,
+    #dfc88a, #c0a060, #e8d5a0, #c4a86a, #7a6040
+  );
+  animation: nl-spin-bands 18s linear infinite;
+}
+.nl-planet__ring-wrap {
+  position: absolute;
+  width: 200px; height: 60px;
+  top: 85px; left: 15px;
+  pointer-events: none;
+  animation: nl-saturn-wobble 14s ease-in-out infinite;
+  transform-origin: center;
+  transform-style: preserve-3d;
+}
+
+/* ── Jupiter ── */
+.nl-planet--jupiter {
+  width: 120px; height: 120px;
+  top: 5%; right: 4%;
+  animation: nl-planet-bob 7s ease-in-out infinite;
+  animation-delay: -2s;
+}
+.nl-planet__clip--jupiter { width: 120px; height: 120px; }
+.nl-planet__surface--jupiter {
+  background: repeating-linear-gradient(
+    to bottom,
+    #c8a870 0px, #e2c688 10px,
+    #b07838 20px, #d4a458 30px,
+    #f0c880 40px, #a06830 50px,
+    #c8a870 60px
+  );
+  background-size: 200% 60px;
+  animation: nl-spin-bands 12s linear infinite;
+}
+
+/* ── Neptune ── */
+.nl-planet--neptune {
+  width: 80px; height: 80px;
+  top: 40%; right: 7%;
+  animation: nl-planet-bob 8s ease-in-out infinite;
+  animation-delay: -4s;
+  /* wrapper also positions the moon */
+  position: absolute;
+}
+.nl-planet__clip--neptune { width: 80px; height: 80px; }
+.nl-planet__surface--neptune {
+  background: linear-gradient(to right,
+    #1a2a8c, #2d4bbf, #4f80e0, #3060c8, #1a2a8c,
+    #4f80e0, #2d4bbf, #1a2a8c
+  );
+  animation: nl-spin-bands 20s linear infinite reverse;
+}
+
+/* ── Mars ── */
+.nl-planet--mars {
+  width: 90px; height: 90px;
+  top: -25px; left: 11%;
+  animation: nl-planet-bob 10s ease-in-out infinite;
+  animation-delay: -6s;
+}
+.nl-planet__clip--mars { width: 90px; height: 90px; }
+.nl-planet__surface--mars {
+  background: linear-gradient(to right,
+    #8b2500, #cc4422, #e05c3a, #f07050, #e05c3a,
+    #cc4422, #b83010, #8b2500
+  );
+  animation: nl-spin-bands 15s linear infinite;
+}
+
+/* ── Moon orbit ── */
+.nl-moon-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  --orbit-r: 56px;
+  animation: nl-orbit var(--orbit-duration, 11s) linear infinite;
+  will-change: transform;
+}
+.nl-moon {
+  position: absolute;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #d8e0f0, #6878a0);
+  box-shadow: 0 0 6px rgba(180,200,255,0.5), inset -2px -2px 4px rgba(0,0,20,0.3);
+  transform: translate(-7px, -7px); /* centre on anchor point */
+}
+
+/* ── Centre vignette ── */
+.nl-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 62% 58% at 50% 50%,
+    rgba(5, 7, 26, 0.72) 0%,
+    rgba(5, 7, 26, 0.22) 60%,
+    transparent 100%
+  );
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* FOCUS RINGS — visible keyboard / switch-access indicators                     */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Global visible focus ring for all interactive elements */
+:focus-visible {
+  outline: 3px solid var(--color-highlight, #ffd700);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Circular buttons (48px) — keep rounded outline */
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 3px solid var(--color-highlight, #ffd700);
+  outline-offset: 3px;
+}
+
+/* Form inputs — tighter */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-accent, #7b61ff);
+  outline-offset: 2px;
+}
+
+/* Never suppress outline without replacement */
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Screen-reader-only utility */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* SHARED UI COMPONENTS                                                          */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── GlowButton shimmer span ── */
+.nl-glow-btn {
+  position: relative;
+  overflow: hidden;
+}
+.nl-btn-shimmer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.22) 50%, transparent 60%);
+  transform: translateX(-150%) skewX(-15deg);
+  pointer-events: none;
+  border-radius: inherit;
+}
+.nl-glow-btn:hover .nl-btn-shimmer {
+  animation: nl-btn-shimmer 0.7s ease forwards;
+}
+
+/* ── GlassCard ── */
+.nl-glass-card {
+  /* styles applied inline in component; class is for targeting */
+}
+
+/* ── Gold gradient title text ── */
+.nl-title-gold {
+  background: linear-gradient(135deg, #ffe066 0%, #ffd700 40%, #ffaa00 70%, #ffd700 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 18px rgba(255, 215, 0, 0.45));
+}
+
+/* ─── Status dot ─────────────────────────────────────────────────────────── */
+.nl-status-dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.nl-status-dot--ok    { background: #69db7c; box-shadow: 0 0 6px #69db7c; }
+.nl-status-dot--error { background: #ff6b6b; box-shadow: 0 0 6px #ff6b6b; }
+.nl-status-dot--wait  { background: #8b8fb3; }
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* REDUCED-MOTION — slow but never frozen                                        */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+@media (prefers-reduced-motion: reduce) {
+  .nl-star {
+    animation-duration: 8s, 200s !important;
+  }
+  .nl-shooting-star {
+    display: none;
+  }
+  .nl-planet__surface,
+  .nl-planet--saturn,
+  .nl-planet--jupiter,
+  .nl-planet--neptune,
+  .nl-planet--mars {
+    animation-duration: 300s !important;
+  }
+  .nl-planet-bob,
+  .nl-saturn-wobble {
+    animation-duration: 30s !important;
+  }
+  .nl-moon-orbit {
+    animation-duration: 60s !important;
+  }
+  .nl-nebula__blob {
+    animation-duration: 120s !important;
+  }
+  /* Galaxy map orbit — very slow, never frozen */
+  [style*="nl-map-orbit"] {
+    animation-duration: 600s !important;
+  }
+}
+
+
+/* ── Planet-reveal pulse (UnlockShop success, 600ms+, no flashing) ─────────── */
+
+@keyframes nl-planet-pulse {
+  0%   { box-shadow: 0 0 0px transparent; opacity: 0; transform: scale(0.85); }
+  30%  { opacity: 1; transform: scale(1.06); }
+  55%  { box-shadow: 0 0 28px var(--nl-glow, #7bf1a8), 0 0 56px var(--nl-glow, #7bf1a8); }
+  75%  { transform: scale(1.0); }
+  100% { box-shadow: 0 0 14px var(--nl-glow, #7bf1a8), 0 0 28px color-mix(in srgb, var(--nl-glow, #7bf1a8) 40%, transparent); opacity: 1; transform: scale(1.0); }
+}
+
+.nl-planet-reveal {
+  animation: nl-planet-pulse 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nl-planet-reveal {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ── Rocket transition star streaks ─────────────────────────────────────────── */
+
+@keyframes nl-streak {
+  0%   { opacity: 0;    transform: rotate(-38deg) translateX(0); }
+  15%  { opacity: 1; }
+  100% { opacity: 0;    transform: rotate(-38deg) translateX(-60px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [style*="nl-streak"] {
+    animation: none !important;
+  }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* MATH MISSION SCENE — keyframes and utility classes                          */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Nebula drift (three independent blobs) ── */
+@keyframes mm-nebula-a {
+  0%   { transform: translate(0px,   0px);   }
+  33%  { transform: translate(28px, -18px);  }
+  66%  { transform: translate(-16px, 22px);  }
+  100% { transform: translate(0px,   0px);   }
+}
+@keyframes mm-nebula-b {
+  0%   { transform: translate(0px,   0px);  }
+  33%  { transform: translate(-24px, 14px); }
+  66%  { transform: translate(18px, -20px); }
+  100% { transform: translate(0px,   0px);  }
+}
+@keyframes mm-nebula-c {
+  0%   { transform: translate(0px,   0px);  }
+  33%  { transform: translate(20px,  20px); }
+  66%  { transform: translate(-22px,-16px); }
+  100% { transform: translate(0px,   0px);  }
+}
+
+/* ── Floating numeral drift — 4 variants for variety ── */
+/* Each moves in a gentle elliptical path; rotate is applied inline.         */
+@keyframes mm-float-1 {
+  0%   { transform: translate(0px,  0px)  rotate(var(--mm-rot, 0deg)); }
+  25%  { transform: translate(var(--mm-dx, 18px), calc(var(--mm-dy, 12px) * 0.5)) rotate(var(--mm-rot, 0deg)); }
+  50%  { transform: translate(var(--mm-dx, 18px), var(--mm-dy, 12px))  rotate(var(--mm-rot, 0deg)); }
+  75%  { transform: translate(calc(var(--mm-dx, 18px) * 0.4), var(--mm-dy, 12px)) rotate(var(--mm-rot, 0deg)); }
+  100% { transform: translate(0px,  0px)  rotate(var(--mm-rot, 0deg)); }
+}
+@keyframes mm-float-2 {
+  0%   { transform: translate(0px, 0px) rotate(var(--mm-rot, 0deg)); }
+  30%  { transform: translate(calc(var(--mm-dx, 14px) * -1), var(--mm-dy, 10px)) rotate(var(--mm-rot, 0deg)); }
+  60%  { transform: translate(var(--mm-dx, 14px), calc(var(--mm-dy, 10px) * -1)) rotate(var(--mm-rot, 0deg)); }
+  100% { transform: translate(0px, 0px) rotate(var(--mm-rot, 0deg)); }
+}
+@keyframes mm-float-3 {
+  0%   { transform: translate(0px, 0px) rotate(var(--mm-rot, 0deg)); }
+  20%  { transform: translate(var(--mm-dx, 20px), 0px) rotate(var(--mm-rot, 0deg)); }
+  50%  { transform: translate(calc(var(--mm-dx, 20px) * 0.5), var(--mm-dy, 14px)) rotate(var(--mm-rot, 0deg)); }
+  80%  { transform: translate(0px, var(--mm-dy, 14px)) rotate(var(--mm-rot, 0deg)); }
+  100% { transform: translate(0px, 0px) rotate(var(--mm-rot, 0deg)); }
+}
+@keyframes mm-float-4 {
+  0%   { transform: translate(0px, 0px) rotate(var(--mm-rot, 0deg)); }
+  40%  { transform: translate(calc(var(--mm-dx, 16px) * -0.7), var(--mm-dy, 18px)) rotate(var(--mm-rot, 0deg)); }
+  70%  { transform: translate(var(--mm-dx, 16px), calc(var(--mm-dy, 18px) * 0.4)) rotate(var(--mm-rot, 0deg)); }
+  100% { transform: translate(0px, 0px) rotate(var(--mm-rot, 0deg)); }
+}
+
+/* ── Planet bob variants ── */
+@keyframes mm-bob-a {
+  0%, 100% { transform: translateY(0px);   }
+  50%       { transform: translateY(-10px); }
+}
+@keyframes mm-bob-b {
+  0%, 100% { transform: translateY(0px);  }
+  50%       { transform: translateY(-8px); }
+}
+
+/* ── Satellite drift (slow left-to-right pass across middle) ── */
+@keyframes mm-sat-drift {
+  0%   { transform: translate(0vw,   0px) rotate(0deg);   }
+  40%  { transform: translate(30vw,  -8px) rotate(-2deg);  }
+  60%  { transform: translate(60vw,  4px) rotate(1deg);   }
+  100% { transform: translate(92vw, -4px) rotate(-1deg);  }
+}
+
+/* ── Satellite blinking lights ── */
+/* Green: slow 3s blink */
+@keyframes mm-blink-green {
+  0%, 80%, 100% { opacity: 0.9; }
+  85%, 95%      { opacity: 0.1; }
+}
+/* Amber: slightly offset 3.7s blink */
+@keyframes mm-blink-amber {
+  0%, 45%, 100% { opacity: 0.9; }
+  50%, 60%      { opacity: 0.1; }
+}
+
+.mm-sat-blink-green  { animation: mm-blink-green  3.0s ease-in-out infinite; }
+.mm-sat-blink-amber  { animation: mm-blink-amber  3.7s ease-in-out infinite; animation-delay: -1.2s; }
+
+/* ── Desktop-only numerals (hidden on mobile) ── */
+.mm-numeral--desktop-only { display: none; }
+@media (min-width: 768px) {
+  .mm-numeral--desktop-only { display: block; }
+}
+
+/* ── prefers-reduced-motion: freeze everything ── */
+@media (prefers-reduced-motion: reduce) {
+  .mm-numeral,
+  .mm-sat-blink-green,
+  .mm-sat-blink-amber {
+    animation: none !important;
+  }
+  /* Nebula and planet animations already suppressed via inline style check  */
+}

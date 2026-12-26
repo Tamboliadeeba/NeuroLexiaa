@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon sun</title>
+  <defs>
+    <radialGradient id="sun_face" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#ffe060"/>
+      <stop offset="100%" stop-color="#f0a000"/>
+    </radialGradient>
+    <radialGradient id="sun_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0a0" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffa000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer glow -->
+  <circle cx="256" cy="256" r="220" fill="url(#sun_glow)"/>
+  <!-- Rays -->
+  <g fill="#f0a000" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round">
+    <polygon points="256,48 272,140 240,140"/>
+    <polygon points="256,464 272,372 240,372"/>
+    <polygon points="48,256 140,272 140,240"/>
+    <polygon points="464,256 372,272 372,240"/>
+    <polygon points="115,115 176,188 154,210"/>
+    <polygon points="397,115 336,188 358,210"/>
+    <polygon points="115,397 176,324 154,302"/>
+    <polygon points="397,397 336,324 358,302"/>
+  </g>
+  <!-- Face circle -->
+  <circle cx="256" cy="256" r="148" fill="url(#sun_face)" stroke="#1a1a2e" stroke-width="4"/>
+  <!-- Eyes -->
+  <ellipse cx="216" cy="238" rx="20" ry="22" fill="#1a1a2e"/>
+  <ellipse cx="296" cy="238" rx="20" ry="22" fill="#1a1a2e"/>
+  <circle cx="210" cy="230" r="6" fill="white"/>
+  <circle cx="290" cy="230" r="6" fill="white"/>
+  <!-- Smile -->
+  <path d="M 200 282 Q 256 320 312 282" fill="none" stroke="#1a1a2e" stroke-width="5" stroke-linecap="round"/>
+  <!-- Cheeks -->
+  <circle cx="192" cy="278" r="18" fill="#f08040" opacity="0.5"/>
+  <circle cx="320" cy="278" r="18" fill="#f08040" opacity="0.5"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon mud puddle</title>
+  <defs>
+    <radialGradient id="mud_puddle" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#8c5a20"/>
+      <stop offset="100%" stop-color="#4a2c08"/>
+    </radialGradient>
+    <radialGradient id="mud_shine" cx="35%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="rgba(200,160,80,0.6)"/>
+      <stop offset="100%" stop-color="rgba(200,160,80,0)"/>
+    </radialGradient>
+  </defs>
+  <!-- Puddle outline glow -->
+  <ellipse cx="256" cy="310" rx="195" ry="115" fill="#3a1c04" opacity="0.3" transform="translate(4,8)"/>
+  <!-- Main puddle -->
+  <ellipse cx="256" cy="310" rx="195" ry="115" fill="url(#mud_puddle)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Shine layer -->
+  <ellipse cx="256" cy="310" rx="195" ry="115" fill="url(#mud_shine)"/>
+  <!-- Mud splatter blobs -->
+  <circle cx="140" cy="215" r="38" fill="#6a4010" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="320" cy="200" r="28" fill="#6a4010" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="390" cy="240" r="22" fill="#6a4010" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="100" cy="268" r="20" fill="#6a4010" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="180" cy="195" r="16" fill="#6a4010" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Ripple rings -->
+  <ellipse cx="256" cy="310" rx="80" ry="45" fill="none" stroke="rgba(200,160,80,0.4)" stroke-width="3"/>
+  <ellipse cx="256" cy="310" rx="130" ry="72" fill="none" stroke="rgba(200,160,80,0.2)" stroke-width="2"/>
+  <!-- Footprint impressions -->
+  <ellipse cx="230" cy="295" rx="16" ry="24" fill="#3a1c04" opacity="0.5" transform="rotate(-15 230 295)"/>
+  <ellipse cx="275" cy="320" rx="16" ry="24" fill="#3a1c04" opacity="0.5" transform="rotate(10 275 320)"/>
+</svg>

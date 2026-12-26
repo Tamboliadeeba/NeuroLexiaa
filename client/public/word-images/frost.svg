@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon frost snowflake</title>
+  <defs>
+    <radialGradient id="frost_flake" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f4ff"/>
+      <stop offset="100%" stop-color="#80c8f0"/>
+    </radialGradient>
+    <radialGradient id="frost_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cceeffe0"/>
+      <stop offset="100%" stop-color="#80c8f000"/>
+    </radialGradient>
+  </defs>
+  <!-- Glow -->
+  <circle cx="256" cy="256" r="230" fill="url(#frost_glow)"/>
+  <!-- Snowflake arms — 6 arms at 60° intervals -->
+  <g stroke="url(#frost_flake)" stroke-width="10" stroke-linecap="round">
+    <line x1="256" y1="82" x2="256" y2="430"/>
+    <line x1="74" y1="159" x2="438" y2="353"/>
+    <line x1="74" y1="353" x2="438" y2="159"/>
+  </g>
+  <g stroke="#1a1a2e" stroke-width="3" stroke-linecap="round">
+    <line x1="256" y1="82" x2="256" y2="430"/>
+    <line x1="74" y1="159" x2="438" y2="353"/>
+    <line x1="74" y1="353" x2="438" y2="159"/>
+  </g>
+  <!-- Branch decorations on each arm -->
+  <g stroke="url(#frost_flake)" stroke-width="7" stroke-linecap="round">
+    <!-- Top arm branches -->
+    <line x1="256" y1="145" x2="228" y2="118"/>
+    <line x1="256" y1="145" x2="284" y2="118"/>
+    <line x1="256" y1="190" x2="228" y2="163"/>
+    <line x1="256" y1="190" x2="284" y2="163"/>
+    <!-- Bottom arm branches -->
+    <line x1="256" y1="367" x2="228" y2="394"/>
+    <line x1="256" y1="367" x2="284" y2="394"/>
+    <line x1="256" y1="322" x2="228" y2="349"/>
+    <line x1="256" y1="322" x2="284" y2="349"/>
+  </g>
+  <g stroke="#1a1a2e" stroke-width="2" stroke-linecap="round">
+    <line x1="256" y1="145" x2="228" y2="118"/>
+    <line x1="256" y1="145" x2="284" y2="118"/>
+    <line x1="256" y1="190" x2="228" y2="163"/>
+    <line x1="256" y1="190" x2="284" y2="163"/>
+    <line x1="256" y1="367" x2="228" y2="394"/>
+    <line x1="256" y1="367" x2="284" y2="394"/>
+    <line x1="256" y1="322" x2="228" y2="349"/>
+    <line x1="256" y1="322" x2="284" y2="349"/>
+  </g>
+  <!-- Centre hexagon -->
+  <circle cx="256" cy="256" r="30" fill="url(#frost_flake)" stroke="#1a1a2e" stroke-width="3"/>
+  <circle cx="256" cy="256" r="16" fill="#b0e8ff" stroke="#1a1a2e" stroke-width="2"/>
+</svg>

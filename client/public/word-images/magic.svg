@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon magic wand</title>
+  <defs>
+    <linearGradient id="magic_wand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9966ff"/>
+      <stop offset="100%" stop-color="#440099"/>
+    </linearGradient>
+    <radialGradient id="magic_star" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffe060"/>
+      <stop offset="100%" stop-color="#f09000"/>
+    </radialGradient>
+  </defs>
+  <!-- Wand handle -->
+  <rect x="290" y="288" width="160" height="28" rx="13" fill="url(#magic_wand)" stroke="#1a1a2e" stroke-width="3" transform="rotate(45 290 288)"/>
+  <!-- Handle grip bands -->
+  <rect x="305" y="300" width="20" height="20" rx="4" fill="rgba(255,255,255,0.2)" stroke="#1a1a2e" stroke-width="1.5" transform="rotate(45 305 300)"/>
+  <rect x="335" y="330" width="16" height="16" rx="4" fill="rgba(255,255,255,0.2)" stroke="#1a1a2e" stroke-width="1.5" transform="rotate(45 335 330)"/>
+  <!-- Star at tip -->
+  <polygon points="190,120 200,155 236,155 208,177 218,212 190,190 162,212 172,177 144,155 180,155"
+    fill="url(#magic_star)" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Star glow -->
+  <circle cx="190" cy="165" r="38" fill="rgba(255,240,100,0.3)"/>
+  <!-- Sparkles around wand -->
+  <g fill="#ffe040" stroke="#1a1a2e" stroke-width="1.5">
+    <!-- Small sparkle top-right -->
+    <polygon points="365,118 368,128 378,128 370,134 373,144 365,138 357,144 360,134 352,128 362,128"/>
+    <!-- Small sparkle left -->
+    <polygon points="98,240 101,248 110,248 103,254 106,262 98,257 90,262 93,254 86,248 95,248"/>
+    <!-- Tiny dots -->
+  </g>
+  <circle cx="320" cy="178" r="8" fill="#ffe040" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="130" cy="170" r="6" fill="#ffe040" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="270" cy="95" r="7" fill="#ffe040" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="390" cy="250" r="6" fill="#cc88ff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="120" cy="320" r="7" fill="#cc88ff" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Trail sparkles along wand -->
+  <circle cx="255" cy="213" r="5" fill="#ffffff"/>
+  <circle cx="305" cy="262" r="4" fill="#ffffff"/>
+  <circle cx="230" cy="240" r="4" fill="#ffe040"/>
+</svg>

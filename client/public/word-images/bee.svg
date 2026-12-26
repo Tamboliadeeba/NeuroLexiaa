@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- bee -->
+  <!-- body -->
+  <ellipse cx="60" cy="68" rx="20" ry="26" fill="#ffd700"/>
+  <!-- stripes -->
+  <rect x="40" y="62" width="40" height="7" fill="#333" rx="2"/>
+  <rect x="40" y="75" width="40" height="7" fill="#333" rx="2"/>
+  <!-- clip body shape -->
+  <ellipse cx="60" cy="68" rx="20" ry="26" fill="none" stroke="#ffd700" stroke-width="0"/>
+  <!-- head -->
+  <circle cx="60" cy="42" r="14" fill="#ffd700"/>
+  <!-- eyes -->
+  <circle cx="55" cy="39" r="3.5" fill="#333"/>
+  <circle cx="65" cy="39" r="3.5" fill="#333"/>
+  <circle cx="56" cy="38" r="1.2" fill="white"/>
+  <circle cx="66" cy="38" r="1.2" fill="white"/>
+  <!-- antennae -->
+  <path d="M54 32 Q48 22 44 18" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="44" cy="18" r="3" fill="#ff6b6b"/>
+  <path d="M66 32 Q72 22 76 18" fill="none" stroke="#333" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="76" cy="18" r="3" fill="#ff6b6b"/>
+  <!-- wings -->
+  <ellipse cx="42" cy="56" rx="14" ry="8" fill="rgba(200,230,255,0.75)" transform="rotate(-20 42 56)"/>
+  <ellipse cx="78" cy="56" rx="14" ry="8" fill="rgba(200,230,255,0.75)" transform="rotate(20 78 56)"/>
+  <!-- stinger -->
+  <polygon points="60,94 56,100 64,100" fill="#333"/>
+</svg>

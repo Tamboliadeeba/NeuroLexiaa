@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon lamp</title>
+  <defs>
+    <linearGradient id="lamp_shade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5e060"/>
+      <stop offset="100%" stop-color="#c09010"/>
+    </linearGradient>
+    <radialGradient id="lamp_glow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fffacc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffe000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lamp_base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8855bb"/>
+      <stop offset="100%" stop-color="#5533aa"/>
+    </linearGradient>
+  </defs>
+  <!-- Glow -->
+  <circle cx="256" cy="210" r="200" fill="url(#lamp_glow)"/>
+  <!-- Shade shadow -->
+  <path d="M 140 248 L 180 108 L 332 108 L 372 248 Z" fill="#1a1a2e" opacity="0.2" transform="translate(5,5)"/>
+  <!-- Lamp shade -->
+  <path d="M 140 248 L 180 108 L 332 108 L 372 248 Z"
+    fill="url(#lamp_shade)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Shade rim top -->
+  <ellipse cx="256" cy="108" rx="78" ry="18" fill="#c09010" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Shade rim bottom -->
+  <ellipse cx="256" cy="248" rx="116" ry="24" fill="#c09010" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Shade shine -->
+  <path d="M 162 248 L 188 118" stroke="rgba(255,255,255,0.3)" stroke-width="18" stroke-linecap="round"/>
+  <!-- Bulb visible under rim -->
+  <ellipse cx="256" cy="248" rx="30" ry="16" fill="#fffaaa" stroke="#c09010" stroke-width="1.5"/>
+  <!-- Stem -->
+  <rect x="244" y="248" width="24" height="110" rx="10" fill="url(#lamp_base)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Knob on stem -->
+  <ellipse cx="256" cy="310" rx="22" ry="16" fill="#6644aa" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Base -->
+  <ellipse cx="256" cy="390" rx="95" ry="35" fill="url(#lamp_base)" stroke="#1a1a2e" stroke-width="3"/>
+  <ellipse cx="256" cy="378" rx="78" ry="28" fill="#7744bb" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Light rays (subtle) -->
+  <line x1="256" y1="250" x2="160" y2="330" stroke="#ffe88055" stroke-width="8" stroke-linecap="round"/>
+  <line x1="256" y1="250" x2="352" y2="330" stroke="#ffe88055" stroke-width="8" stroke-linecap="round"/>
+  <line x1="256" y1="250" x2="256" y2="350" stroke="#ffe88055" stroke-width="8" stroke-linecap="round"/>
+</svg>

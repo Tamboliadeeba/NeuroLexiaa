@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon mousetrap</title>
+  <defs>
+    <linearGradient id="trap_wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c89050"/>
+      <stop offset="100%" stop-color="#8a5820"/>
+    </linearGradient>
+    <linearGradient id="trap_metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d0d0d0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#909090"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="256" cy="430" rx="170" ry="20" fill="#1a1a2e" opacity="0.2"/>
+  <!-- Wooden base -->
+  <rect x="88" y="350" width="336" height="68" rx="12" fill="url(#trap_wood)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Wood grain lines -->
+  <line x1="100" y1="358" x2="100" y2="410" stroke="rgba(80,40,0,0.25)" stroke-width="2"/>
+  <line x1="140" y1="355" x2="140" y2="412" stroke="rgba(80,40,0,0.2)" stroke-width="2"/>
+  <line x1="180" y1="353" x2="180" y2="413" stroke="rgba(80,40,0,0.2)" stroke-width="2"/>
+  <line x1="330" y1="353" x2="330" y2="413" stroke="rgba(80,40,0,0.2)" stroke-width="2"/>
+  <line x1="370" y1="355" x2="370" y2="413" stroke="rgba(80,40,0,0.2)" stroke-width="2"/>
+  <line x1="410" y1="358" x2="410" y2="410" stroke="rgba(80,40,0,0.2)" stroke-width="2"/>
+  <!-- Spring coil -->
+  <path d="M 200 350 Q 192 330 204 315 Q 216 300 228 315 Q 240 330 252 315 Q 264 300 276 315 Q 288 330 300 315 Q 312 300 324 315 Q 336 330 330 350"
+    fill="none" stroke="url(#trap_metal)" stroke-width="9" stroke-linecap="round"/>
+  <!-- Snap bar (set position — raised) -->
+  <path d="M 140 350 Q 180 200 256 170 Q 332 200 372 350"
+    fill="none" stroke="url(#trap_metal)" stroke-width="12" stroke-linecap="round"/>
+  <!-- Snap bar ends anchors -->
+  <circle cx="140" cy="350" r="12" fill="#a0a0a0" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="372" cy="350" r="12" fill="#a0a0a0" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Bait platform -->
+  <ellipse cx="256" cy="338" rx="36" ry="22" fill="#e0c068" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Cheese on bait -->
+  <path d="M 228 338 L 284 338 L 280 322 L 232 322 Z" fill="#ffe040" stroke="#1a1a2e" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="248" cy="330" r="5" fill="#c09000"/>
+  <circle cx="264" cy="328" r="4" fill="#c09000"/>
+  <circle cx="272" cy="333" r="3.5" fill="#c09000"/>
+</svg>

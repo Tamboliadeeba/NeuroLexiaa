@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon night sky</title>
+  <defs>
+    <radialGradient id="night_sky" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1a1a60"/>
+      <stop offset="100%" stop-color="#04040a"/>
+    </radialGradient>
+    <radialGradient id="night_moon" cx="35%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffe880"/>
+      <stop offset="100%" stop-color="#c08820"/>
+    </radialGradient>
+  </defs>
+  <!-- Sky background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#night_sky)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Crescent moon -->
+  <path d="M 310 120 A 95 95 0 1 1 310 310 A 65 65 0 1 0 310 120 Z"
+    fill="url(#night_moon)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Stars scattered -->
+  <polygon points="150,155 155,170 170,170 158,180 163,196 150,186 137,196 142,180 130,170 145,170"
+    fill="#ffe040"/>
+  <polygon points="380,220 384,231 396,231 386,238 390,250 380,243 370,250 374,238 364,231 376,231"
+    fill="#ffe040"/>
+  <polygon points="110,270 113,280 124,280 115,286 118,297 110,291 102,297 105,286 96,280 107,280"
+    fill="#ffe040"/>
+  <!-- Small star dots -->
+  <circle cx="200" cy="200" r="4" fill="white"/>
+  <circle cx="420" cy="150" r="4" fill="white"/>
+  <circle cx="420" cy="360" r="3" fill="white"/>
+  <circle cx="180" cy="380" r="3" fill="white"/>
+  <circle cx="90" cy="160" r="3" fill="white"/>
+  <circle cx="340" cy="130" r="3" fill="white"/>
+  <circle cx="460" cy="260" r="2.5" fill="white"/>
+  <circle cx="70" cy="340" r="2.5" fill="white"/>
+  <circle cx="240" cy="440" r="3" fill="white"/>
+  <circle cx="360" cy="420" r="2.5" fill="white"/>
+  <!-- Milky way hint -->
+  <path d="M 80 430 Q 200 300 300 200 Q 380 130 450 80" fill="none" stroke="rgba(200,200,255,0.1)" stroke-width="30"/>
+</svg>

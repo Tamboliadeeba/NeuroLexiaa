@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- owl -->
+  <!-- body -->
+  <ellipse cx="60" cy="76" rx="24" ry="30" fill="#8b6914"/>
+  <!-- wing feather texture -->
+  <path d="M38 72 Q32 80 36 92 Q44 96 50 86" fill="#6b4a0a" opacity="0.5"/>
+  <path d="M82 72 Q88 80 84 92 Q76 96 70 86" fill="#6b4a0a" opacity="0.5"/>
+  <!-- head -->
+  <circle cx="60" cy="48" r="22" fill="#a07820"/>
+  <!-- ear tufts -->
+  <polygon points="50,30 44,14 54,28" fill="#8b6914"/>
+  <polygon points="70,30 76,14 66,28" fill="#8b6914"/>
+  <!-- face disc -->
+  <ellipse cx="60" cy="52" rx="17" ry="15" fill="#d4b86a" opacity="0.8"/>
+  <!-- eyes -->
+  <circle cx="52" cy="48" r="7" fill="#ffd700"/>
+  <circle cx="68" cy="48" r="7" fill="#ffd700"/>
+  <circle cx="52" cy="48" r="4" fill="#333"/>
+  <circle cx="68" cy="48" r="4" fill="#333"/>
+  <circle cx="53" cy="47" r="1.5" fill="white"/>
+  <circle cx="69" cy="47" r="1.5" fill="white"/>
+  <!-- beak -->
+  <polygon points="60,55 55,62 65,62" fill="#e05c3a"/>
+  <!-- feet -->
+  <path d="M50 104 Q44 110 40 112 M50 104 Q50 112 50 114 M50 104 Q56 110 58 112" fill="none" stroke="#c8a870" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 104 Q64 110 62 112 M70 104 Q70 112 70 114 M70 104 Q76 110 80 112" fill="none" stroke="#c8a870" stroke-width="3" stroke-linecap="round"/>
+</svg>

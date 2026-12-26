@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon cup</title>
+  <defs>
+    <linearGradient id="cup_body" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4488ee"/>
+      <stop offset="100%" stop-color="#2255bb"/>
+    </linearGradient>
+    <linearGradient id="cup_inside" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#88aaf8"/>
+      <stop offset="100%" stop-color="#4466cc"/>
+    </linearGradient>
+  </defs>
+  <!-- Cup body -->
+  <path d="M 148 200 L 174 400 Q 256 420 338 400 L 364 200 Z"
+    fill="url(#cup_body)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Inner rim -->
+  <ellipse cx="256" cy="200" rx="108" ry="28" fill="url(#cup_inside)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Handle -->
+  <path d="M 364 250 Q 430 250 430 310 Q 430 370 364 370"
+    fill="none" stroke="url(#cup_body)" stroke-width="32" stroke-linecap="round"/>
+  <path d="M 364 250 Q 430 250 430 310 Q 430 370 364 370"
+    fill="none" stroke="#1a1a2e" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Sheen -->
+  <path d="M 172 220 Q 182 300 180 385" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Steam wisps -->
+  <path d="M 210 172 Q 200 145 210 118 Q 220 95 210 68" fill="none" stroke="#ccddff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 256 165 Q 246 138 256 111 Q 266 88 256 61" fill="none" stroke="#ccddff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 302 172 Q 312 145 302 118 Q 292 95 302 68" fill="none" stroke="#ccddff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <!-- Polka dots on cup -->
+  <circle cx="220" cy="295" r="12" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="265" cy="270" r="10" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="305" cy="305" r="11" fill="rgba(255,255,255,0.3)"/>
+</svg>

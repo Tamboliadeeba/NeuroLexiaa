@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon blue bird</title>
+  <defs>
+    <radialGradient id="bird_body" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#50aaff"/>
+      <stop offset="100%" stop-color="#1055cc"/>
+    </radialGradient>
+    <radialGradient id="bird_wing" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#70bbff"/>
+      <stop offset="100%" stop-color="#2266cc"/>
+    </radialGradient>
+  </defs>
+  <!-- Branch -->
+  <rect x="80" y="385" width="352" height="28" rx="14" fill="#8B5E3C" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Feet -->
+  <line x1="240" y1="385" x2="225" y2="410" stroke="#f0b030" stroke-width="5" stroke-linecap="round"/>
+  <line x1="240" y1="385" x2="246" y2="413" stroke="#f0b030" stroke-width="5" stroke-linecap="round"/>
+  <line x1="240" y1="385" x2="258" y2="407" stroke="#f0b030" stroke-width="5" stroke-linecap="round"/>
+  <!-- Tail feathers -->
+  <path d="M 318 345 Q 375 310 385 270 Q 390 245 370 240" fill="url(#bird_body)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <path d="M 318 355 Q 385 330 400 285" fill="none" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body -->
+  <ellipse cx="228" cy="338" rx="100" ry="75" fill="url(#bird_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Belly -->
+  <ellipse cx="215" cy="355" rx="52" ry="46" fill="#d0eaff" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Wing -->
+  <ellipse cx="248" cy="330" rx="70" ry="42" fill="url(#bird_wing)" stroke="#1a1a2e" stroke-width="2.5" transform="rotate(-10 248 330)"/>
+  <!-- Wing feather lines -->
+  <path d="M 196 320 Q 248 315 310 330" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+  <path d="M 196 335 Q 248 328 310 344" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3"/>
+  <!-- Head -->
+  <circle cx="168" cy="280" r="62" fill="url(#bird_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Eye -->
+  <circle cx="150" cy="268" r="18" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="152" cy="268" r="11" fill="#1a1a2e"/>
+  <circle cx="148" cy="263" r="4" fill="white"/>
+  <!-- Beak -->
+  <polygon points="112,278 90,288 112,300" fill="#f0b030" stroke="#1a1a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tuft -->
+  <path d="M 162 220 Q 158 195 170 178 Q 182 195 178 218" fill="url(#bird_body)" stroke="#1a1a2e" stroke-width="2"/>
+</svg>

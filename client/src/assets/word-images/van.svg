@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon van</title>
+  <defs>
+    <linearGradient id="van_body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3399ee"/>
+      <stop offset="100%" stop-color="#1166aa"/>
+    </linearGradient>
+    <linearGradient id="van_window" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#aaddff"/>
+      <stop offset="100%" stop-color="#66aadd"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="256" cy="415" rx="185" ry="20" fill="#1a1a2e" opacity="0.2"/>
+  <!-- Van body -->
+  <rect x="68" y="245" width="376" height="155" rx="20" fill="url(#van_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Cab -->
+  <path d="M 280 245 L 320 155 L 420 155 L 444 245 Z" fill="url(#van_body)" stroke="#1a1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Front windshield -->
+  <path d="M 290 240 L 326 162 L 412 162 L 438 240 Z" fill="url(#van_window)" stroke="#1a1a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Windshield divider -->
+  <line x1="364" y1="162" x2="364" y2="240" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Side cargo windows -->
+  <rect x="92" y="268" width="78" height="58" rx="8" fill="url(#van_window)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <rect x="188" y="268" width="78" height="58" rx="8" fill="url(#van_window)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Shine on body -->
+  <path d="M 82 265 L 82 355" stroke="rgba(255,255,255,0.3)" stroke-width="16" stroke-linecap="round"/>
+  <!-- Wheels -->
+  <circle cx="168" cy="408" r="52" fill="#333" stroke="#1a1a2e" stroke-width="3.5"/>
+  <circle cx="168" cy="408" r="32" fill="#666" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="168" cy="408" r="14" fill="#999"/>
+  <circle cx="360" cy="408" r="52" fill="#333" stroke="#1a1a2e" stroke-width="3.5"/>
+  <circle cx="360" cy="408" r="32" fill="#666" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="360" cy="408" r="14" fill="#999"/>
+  <!-- Headlight -->
+  <ellipse cx="444" cy="205" rx="20" ry="14" fill="#ffe880" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Logo on side -->
+  <circle cx="246" cy="335" r="24" fill="rgba(255,255,255,0.2)" stroke="#1a1a2e" stroke-width="2"/>
+</svg>

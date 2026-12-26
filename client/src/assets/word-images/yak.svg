@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- yak -->
+  <!-- body (large, shaggy) -->
+  <ellipse cx="64" cy="76" rx="32" ry="24" fill="#5a4030"/>
+  <!-- shaggy belly fur -->
+  <path d="M32 82 Q36 96 48 100 Q60 104 72 100 Q84 96 88 84" fill="#3a2820" opacity="0.5"/>
+  <!-- head -->
+  <ellipse cx="30" cy="64" rx="20" ry="17" fill="#5a4030"/>
+  <!-- horns -->
+  <path d="M24 50 Q18 36 24 28" fill="none" stroke="#e8c87a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M36 48 Q44 36 42 28" fill="none" stroke="#e8c87a" stroke-width="5" stroke-linecap="round"/>
+  <!-- eye -->
+  <circle cx="26" cy="62" r="4" fill="#333"/>
+  <circle cx="27" cy="61" r="1.5" fill="white"/>
+  <!-- nostrils -->
+  <ellipse cx="16" cy="70" rx="5" ry="4" fill="#3a2820"/>
+  <!-- muzzle -->
+  <ellipse cx="16" cy="72" rx="8" ry="5" fill="#7a6050"/>
+  <!-- legs -->
+  <rect x="42" y="92" width="10" height="18" rx="5" fill="#3a2820"/>
+  <rect x="56" y="94" width="10" height="16" rx="5" fill="#3a2820"/>
+  <rect x="70" y="94" width="10" height="16" rx="5" fill="#3a2820"/>
+  <rect x="84" y="92" width="10" height="18" rx="5" fill="#3a2820"/>
+  <!-- tail (bushy) -->
+  <path d="M96 74 Q108 70 110 80 Q112 90 104 88" fill="#3a2820" stroke-width="0"/>
+  <ellipse cx="106" cy="80" rx="8" ry="5" fill="#3a2820"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- bat (animal) -->
+  <ellipse cx="60" cy="64" rx="14" ry="10" fill="#4a2c6e"/>
+  <!-- wings -->
+  <path d="M46 64 Q20 50 8 58 Q16 70 30 68 Q40 72 46 68Z" fill="#6b3fa0"/>
+  <path d="M74 64 Q100 50 112 58 Q104 70 90 68 Q80 72 74 68Z" fill="#6b3fa0"/>
+  <!-- head -->
+  <ellipse cx="60" cy="52" rx="11" ry="9" fill="#4a2c6e"/>
+  <!-- ears -->
+  <polygon points="52,47 49,38 57,44" fill="#6b3fa0"/>
+  <polygon points="68,47 71,38 63,44" fill="#6b3fa0"/>
+  <!-- eyes -->
+  <circle cx="56" cy="52" r="2.5" fill="#ff6b6b"/>
+  <circle cx="64" cy="52" r="2.5" fill="#ff6b6b"/>
+</svg>

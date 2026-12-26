@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cartoon fox</title>
+  <defs>
+    <radialGradient id="fox_body" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f07030"/>
+      <stop offset="100%" stop-color="#b04010"/>
+    </radialGradient>
+    <radialGradient id="fox_belly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde8d0"/>
+      <stop offset="100%" stop-color="#f0c090"/>
+    </radialGradient>
+  </defs>
+  <!-- Tail -->
+  <path d="M 335 385 Q 430 340 440 270 Q 450 200 400 180 Q 370 170 360 195" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Tail white tip -->
+  <ellipse cx="405" cy="175" rx="35" ry="28" fill="white" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Body -->
+  <ellipse cx="235" cy="348" rx="115" ry="105" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Belly -->
+  <ellipse cx="235" cy="368" rx="60" ry="65" fill="url(#fox_belly)" stroke="#1a1a2e" stroke-width="2"/>
+  <!-- Head -->
+  <ellipse cx="235" cy="205" rx="100" ry="90" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3.5"/>
+  <!-- Ears -->
+  <polygon points="175,148 155,78 218,128" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="180,142 170,100 208,128" fill="#f0a080"/>
+  <polygon points="295,148 315,78 252,128" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="290,142 300,100 262,128" fill="#f0a080"/>
+  <!-- Snout -->
+  <ellipse cx="235" cy="240" rx="52" ry="38" fill="url(#fox_belly)" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Nose -->
+  <ellipse cx="235" cy="222" rx="14" ry="10" fill="#1a1a2e"/>
+  <circle cx="229" cy="218" r="4" fill="rgba(255,255,255,0.5)"/>
+  <!-- Eyes -->
+  <ellipse cx="200" cy="192" rx="20" ry="21" fill="#f5c030" stroke="#1a1a2e" stroke-width="2.5"/>
+  <ellipse cx="270" cy="192" rx="20" ry="21" fill="#f5c030" stroke="#1a1a2e" stroke-width="2.5"/>
+  <ellipse cx="201" cy="193" rx="10" ry="16" fill="#1a1a2e"/>
+  <ellipse cx="271" cy="193" rx="10" ry="16" fill="#1a1a2e"/>
+  <circle cx="196" cy="186" r="4" fill="white"/>
+  <circle cx="266" cy="186" r="4" fill="white"/>
+  <!-- Smile -->
+  <path d="M 218 252 Q 235 264 252 252" fill="none" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Legs -->
+  <rect x="178" y="425" width="44" height="50" rx="20" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <rect x="270" y="425" width="44" height="50" rx="20" fill="url(#fox_body)" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Black paws -->
+  <ellipse cx="200" cy="474" rx="25" ry="12" fill="#1a1a2e"/>
+  <ellipse cx="292" cy="474" rx="25" ry="12" fill="#1a1a2e"/>
+</svg>
